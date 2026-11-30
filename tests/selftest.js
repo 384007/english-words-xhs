@@ -154,6 +154,46 @@ ok(game.deserializeState('not json').stars === 0, 'deserialize bad input never t
 ok(game.PaymentProvider.enabled === false, 'PaymentProvider default OFF');
 ok(game.PaymentProvider.hasPermission() === false, 'PaymentProvider no permission by default');
 
+/* ---------------- V1.2.0 expansion (group 'cartoon') ---------------- */
+ok(game.VERSION === '1.2.0', 'engine VERSION is 1.2.0 (got ' + game.VERSION + ')');
+var cartoonWorlds = WORLDS.filter(function (w) { return w.group === 'cartoon'; });
+var cartoonWords = 0;
+cartoonWorlds.forEach(function (w) { cartoonWords += w.words.length; });
+ok(cartoonWorlds.length >= 35 && cartoonWords >= 3000,
+  'V1.2.0 adds >=35 cartoon worlds and >=3000 words (got ' + cartoonWorlds.length + ' / ' + cartoonWords + ')');
+var otherLower = {}, cartoonSeen = {}, crossDup = [];
+WORLDS.forEach(function (w) {
+  if (w.group === 'cartoon') { return; }
+  w.words.forEach(function (e) { otherLower[String(e.word).toLowerCase()] = w.key; });
+});
+cartoonWorlds.forEach(function (w) {
+  w.words.forEach(function (e) {
+    var lw = String(e.word).toLowerCase();
+    if (otherLower[lw] || cartoonSeen[lw]) { crossDup.push(e.word); }
+    cartoonSeen[lw] = true;
+  });
+});
+ok(crossDup.length === 0, 'V1.2.0 words are new to the library, case-insensitive (' + crossDup.length + ' dups: ' + crossDup.slice(0, 5).join(',') + ')');
+var noWord = [], sentSeen = {}, sentDup = [];
+WORLDS.forEach(function (w) {
+  if (w.group !== 'cartoon') { w.words.forEach(function (e) { sentSeen[String(e.sentence).toLowerCase()] = true; }); }
+});
+cartoonWorlds.forEach(function (w) {
+  w.words.forEach(function (e) {
+    var lw = String(e.word).toLowerCase().replace(/-/g, ' ');
+    var stem = lw.slice(0, Math.max(2, lw.length - 2));
+    if (String(e.sentence).toLowerCase().replace(/-/g, ' ').indexOf(stem) < 0) { noWord.push(e.word); }
+    var ls = String(e.sentence).toLowerCase();
+    if (sentSeen[ls]) { sentDup.push(e.word); }
+    sentSeen[ls] = true;
+  });
+});
+ok(noWord.length === 0, 'every V1.2.0 example sentence uses its word (' + noWord.length + ' bad: ' + noWord.slice(0, 5).join(',') + ')');
+ok(sentDup.length === 0, 'every V1.2.0 example sentence is unique in the library (' + sentDup.length + ' repeated)');
+var html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+var unwired = files.filter(function (f) { return html.indexOf('src="' + f + '"') < 0; });
+ok(unwired.length === 0, 'index.html loads every data file on disk (' + unwired.length + ' missing: ' + unwired.slice(0, 3).join(',') + ')');
+
 /* ---------------- report ---------------- */
 console.log('');
 console.log('Word Adventure selftest');

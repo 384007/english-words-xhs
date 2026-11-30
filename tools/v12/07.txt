@@ -1,0 +1,59 @@
+@ v12-quest|Adventure & Pirates|冒险与海盗|🗺️
+explorer|探险家|ex-plor-er|The explorer crossed the desert on a camel.|探险家骑着骆驼穿越沙漠。|🧭
+quest|探索；任务||The knights set off on a quest to find the lost crown.|骑士们出发去寻找丢失的王冠。|⚔️
+clue|线索||The muddy paw print was our first clue.|那个泥爪印是我们的第一条线索。|🐾
+mystery|谜；神秘的事|mys-ter-y|Who ate the cake is still a mystery.|谁吃了蛋糕仍然是个谜。|❓
+hidden|隐藏的|hid-den|We found a hidden door behind the bookshelf.|我们在书架后面发现了一扇暗门。|🚪
+swamp|沼泽||Alligators live in the swamp near the river.|短吻鳄生活在河边的沼泽里。|🐊
+trail|小道；踪迹||Follow the trail until you reach the waterfall.|沿着小路一直走到瀑布。|🥾
+footprint|脚印|foot-print|We followed the footprints in the snow.|我们顺着雪地上的脚印走。|👣
+rope|绳子||Hold on tight to the rope and climb up.|紧紧抓住绳子往上爬。|🪢
+ladder|梯子|lad-der|Dad climbed the ladder to fix the roof.|爸爸爬上梯子去修屋顶。|🪜
+flashlight|手电筒|flash-light|Shine your flashlight into the dark tunnel.|用手电筒照一照黑漆漆的隧道。|🔦
+campfire|营火|camp-fire|We toasted marshmallows over the campfire.|我们在营火上烤棉花糖。|🔥
+hike|徒步旅行||We went on a long hike up the mountain.|我们徒步走了很远上山。|🥾
+hiker|徒步旅行者|hik-er|The hikers stopped for lunch by the lake.|徒步者们在湖边停下来吃午饭。|🎒
+binoculars|双筒望远镜|bi-noc-u-lars|I watched the eagles through my binoculars.|我用双筒望远镜看老鹰。|🔭
+telescope|望远镜|tel-e-scope|With a telescope, you can see the rings of Saturn.|用望远镜可以看到土星环。|🔭
+jewel|宝石|jew-el|The queen's crown had a giant green jewel.|女王的王冠上有一颗巨大的绿宝石。|💎
+ruby|红宝石|ru-by|The dragon guarded a ruby as big as an egg.|巨龙守护着一颗鸡蛋那么大的红宝石。|❤️
+trap|陷阱；困住||The clever mouse avoided the trap.|聪明的老鼠避开了陷阱。|🪤
+heroine|女英雄|her-o-ine|The heroine of the story is a brave young girl.|这个故事的女主角是一个勇敢的女孩。|🦸‍♀️
+villain|坏人；反派|vil-lain|The villain tried to steal the city's power.|反派想偷走城市的电力。|🦹
+enemy|敌人|en-e-my|Cats and mice are old enemies in cartoons.|动画片里猫和老鼠是老对头。|⚔️
+sidekick|助手；跟班|side-kick|Every superhero needs a funny sidekick.|每个超级英雄都需要一个有趣的助手。|🦸
+partner|伙伴；搭档|part-ner|Find a partner and practice the dialogue.|找个搭档练习这段对话。|🤝
+mission|任务|mis-sion|Our mission is to find the missing puppy.|我们的任务是找到走失的小狗。|🎯
+discovery|发现|dis-cov-er-y|Finding the old coin was an exciting discovery.|找到那枚古币是一个激动人心的发现。|🪙
+legend|传说|leg-end|Legend says a giant lives on that mountain.|传说那座山上住着一个巨人。|📜
+pyramid|金字塔|pyr-a-mid|The ancient pyramid was taller than any building in town.|那座古老的金字塔比镇上任何建筑都高。|🔺
+statue|雕像|stat-ue|Pigeons sat on the head of the statue.|鸽子停在雕像的头上。|🗿
+scroll|卷轴；滚动||The wizard unrolled an old scroll covered in symbols.|巫师展开一张满是符号的旧卷轴。|📜
+captain|船长；队长|cap-tain|The captain shouted, "All hands on deck!"|船长喊道：“全体人员上甲板！”|👨‍✈️
+crew|全体船员||The crew worked together to raise the sail.|船员们齐心协力升起船帆。|⛵
+deck|甲板||We stood on the deck and watched the dolphins.|我们站在甲板上看海豚。|🚢
+mast|桅杆||The pirate flag flew from the top of the mast.|海盗旗在桅杆顶上飘扬。|🏴‍☠️
+anchor|锚|an-chor|Drop the anchor so the boat doesn't drift.|抛锚，这样船就不会漂走。|⚓
+cannon|大炮|can-non|The old fort still has a rusty cannon.|那座古堡里还有一门生锈的大炮。|💣
+plank|木板||The pirates made the prisoner walk the plank.|海盗们逼俘虏走跳板。|🪵
+sword|剑||The knight pulled his sword out of the stone.|骑士从石头里拔出了他的剑。|🗡️
+cutlass|短弯刀|cut-lass|The pirate waved his cutlass and laughed.|海盗挥舞着短弯刀哈哈大笑。|🏴‍☠️
+hook|钩子||Captain Hook has a hook instead of a hand.|胡克船长的一只手是个钩子。|🪝
+eyepatch|眼罩|eye-patch|The pirate wore an eyepatch over one eye.|海盗一只眼睛上戴着眼罩。|🏴‍☠️
+shipwreck|沉船|ship-wreck|Divers found treasure inside the old shipwreck.|潜水员在那艘旧沉船里找到了财宝。|🚢
+shore|海岸；岸边||We collected shells along the shore.|我们沿着海岸捡贝壳。|🐚
+port|港口||The ship stayed in port during the storm.|暴风雨期间船停在港口里。|⚓
+dock|码头||We waited on the dock for the ferry.|我们在码头上等渡船。|🛳️
+mermaid|美人鱼|mer-maid|The mermaid sang to the sailors from a rock.|美人鱼坐在岩石上给水手们唱歌。|🧜‍♀️
+oar|桨||He lost an oar and the boat went in circles.|他丢了一只桨，船就在原地打转。|🚣
+scuba|水肺潜水|scu-ba|My aunt goes scuba diving near coral reefs.|我阿姨在珊瑚礁附近水肺潜水。|🤿
+snorkel|通气管；浮潜|snor-kel|With a snorkel, I could watch fish for hours.|戴着通气管，我能看鱼看上好几个小时。|🤿
+diver|潜水员|di-ver|The diver swam down to look at the turtle.|潜水员游下去看那只海龟。|🤿
+drift|漂流||Our beach ball drifted out to sea.|我们的沙滩球漂到海里去了。|🏐
+overboard|落水；从船上|o-ver-board|Help! My hat blew overboard!|救命！我的帽子被风吹到海里了！|👒
+ashore|上岸|a-shore|The sailors rowed ashore to look for water.|水手们划船上岸去找水。|🏝️
+matey|伙计（海盗用语）|mate-y|Welcome aboard, matey!|欢迎上船，伙计！|🏴‍☠️
+loot|战利品；抢劫||The pirates hid their loot on a tiny island.|海盗们把战利品藏在一个小岛上。|💰
+plunder|掠夺|plun-der|The pirates planned to plunder the king's ship.|海盗们计划抢劫国王的船。|⚔️
+voyage|航行|voy-age|The voyage across the ocean took three weeks.|横渡大洋的航行花了三个星期。|⛵
+cruise|乘船游览||We went on a cruise to the islands.|我们乘船游览了那些岛屿。|🛳️

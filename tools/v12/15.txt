@@ -1,0 +1,55 @@
+@ v12-play|Toys, Games & Sports 2|玩具、游戏与运动 2|🎮
+puppet|木偶|pup-pet|We put on a puppet show for our parents.|我们给父母表演了一场木偶戏。|🧸
+lego|乐高积木|le-go|I built a spaceship out of lego.|我用乐高拼了一艘宇宙飞船。|🧱
+jigsaw|拼图|jig-saw|The jigsaw has a thousand tiny pieces.|这幅拼图有一千块小碎片。|🧩
+yo-yo|悠悠球|yo-yo|He can do three tricks with his yo-yo.|他能用悠悠球玩三种花样。|🪀
+tricycle|三轮车|tri-cy-cle|My little brother rides a red tricycle.|我弟弟骑一辆红色的三轮车。|🚲
+sandbox|沙坑|sand-box|The kids dug for treasure in the sandbox.|孩子们在沙坑里挖宝藏。|🏖️
+trampoline|蹦床|tram-po-line|We bounced on the trampoline until dinner.|我们在蹦床上一直跳到吃晚饭。|🤸
+tag|捉人游戏；标签||Let's play tag; you're it!|我们玩捉人游戏吧，你来抓！|🏃
+hopscotch|跳房子|hop-scotch|We drew a hopscotch grid with chalk.|我们用粉笔画了跳房子的格子。|🖍️
+winner|获胜者|win-ner|The winner gets a gold medal.|获胜者会得到一枚金牌。|🥇
+loser|失败者||Don't be a sore loser; shake hands with the winner.|别输不起，和赢家握握手。|🤝
+checkers|跳棋|check-ers|Grandpa taught me how to play checkers.|爷爷教我下跳棋。|⚫
+controller|游戏手柄；控制器|con-trol-ler|Pass me the controller, it's my turn.|把手柄给我，轮到我了。|🎮
+joystick|操纵杆|joy-stick|Move the joystick to make the plane fly.|移动操纵杆让飞机飞起来。|🕹️
+unfair|不公平的|un-fair|It's unfair that he got two turns!|他玩了两次，这不公平！|😤
+make-believe|假装的；想象游戏|make-be-lieve|We played a make-believe game about dragons.|我们玩了一个关于龙的想象游戏。|🐉
+fort|堡垒||We built a blanket fort in the living room.|我们在客厅里用毯子搭了个堡垒。|🏰
+treehouse|树屋|tree-house|Dad helped us build a treehouse in the garden.|爸爸帮我们在花园里搭了一个树屋。|🌳
+playdate|玩伴聚会|play-date|I have a playdate with Mia after school.|放学后我和米娅约好一起玩。|🧸
+sleepover|过夜聚会|sleep-o-ver|We watched movies all night at the sleepover.|过夜聚会上我们看了一整晚电影。|🌙
+invitation|邀请函|in-vi-ta-tion|I got an invitation to Leo's birthday party.|我收到了里奥生日派对的邀请函。|💌
+hobby|爱好|hob-by|My hobby is collecting stickers.|我的爱好是收集贴纸。|⭐
+pastime|消遣|pas-time|Fishing is Grandpa's favorite pastime.|钓鱼是爷爷最喜欢的消遣。|🎣
+sport|运动||Which sport do you like best?|你最喜欢哪项运动？|🏅
+tournament|锦标赛|tour-na-ment|Our team made it to the final of the tournament.|我们队进入了锦标赛决赛。|🏆
+league|联赛；联盟||My brother plays in a junior football league.|我哥哥在少年足球联赛里踢球。|⚽
+fixture|比赛日程；固定装置|fix-ture|The fixture list shows we play every Saturday.|赛程表显示我们每周六都有比赛。|📅
+semifinal|半决赛|sem-i-fi-nal|We lost in the semifinal by one point.|我们在半决赛中以一分之差输了。|🥈
+quarterfinal|四分之一决赛|quar-ter-fi-nal|The quarterfinal was the most exciting match.|四分之一决赛是最激动人心的比赛。|🏟️
+championship|冠军赛|cham-pi-on-ship|They won the swimming championship this year.|他们今年赢得了游泳冠军赛。|🏊
+relay|接力赛|re-lay|I ran the last part of the relay race.|我跑了接力赛的最后一棒。|🏃
+hurdle|跨栏；障碍|hur-dle|She jumped over every hurdle without falling.|她跨过了每一个栏，一次都没摔倒。|🏃‍♀️
+javelin|标枪|jav-e-lin|He threw the javelin farther than anyone.|他的标枪掷得比谁都远。|🎯
+discus|铁饼|dis-cus|The discus flew across the field.|铁饼飞过了运动场。|🥏
+shotput|铅球|shot-put|The shotput is a heavy metal ball.|铅球是一个沉重的金属球。|⚫
+rugby|橄榄球|rug-by|Rugby players are covered in mud after a game.|橄榄球运动员赛后满身是泥。|🏉
+softball|垒球|soft-ball|We played softball at the summer camp.|我们在夏令营打垒球。|🥎
+polo|马球||In polo, players hit the ball while riding horses.|打马球时，球员骑在马上击球。|🐎
+snowboarding|单板滑雪|snow-board-ing|Snowboarding is harder than it looks.|单板滑雪比看起来难。|🏂
+photography|摄影|pho-tog-ra-phy|My uncle loves photography and takes pictures of birds.|我叔叔喜欢摄影，经常拍鸟。|📷
+crossword|填字游戏|cross-word|Dad does the crossword in the newspaper every day.|爸爸每天都做报纸上的填字游戏。|📰
+trivia|琐事；常识问答|triv-i-a|Our family plays trivia after dinner.|我们一家人晚饭后玩知识问答。|❓
+lap|一圈；大腿||The runners did four laps of the track.|跑步运动员跑了四圈跑道。|🏃
+finish|结束；终点|fin-ish|We crossed the finish line together.|我们一起冲过了终点线。|🏁
+pitch|球场；投掷||The football pitch was wet after the rain.|雨后足球场湿漉漉的。|⚽
+hoop|篮筐；圈||She can spin a hoop around her waist for ages.|她能把呼啦圈在腰上转很久。|⭕
+tackle|抢断；处理|tack-le|He made a great tackle and got the ball back.|他一个漂亮的抢断把球夺了回来。|🏈
+dodge|躲避||We played dodgeball and I dodged every throw.|我们玩躲避球，我躲过了每一次投掷。|🤾
+warm-up|热身|warm-up|Always do a warm-up before you run.|跑步前一定要热身。|🤸
+pads|护垫||Wear knee pads when you go skating.|滑旱冰时要戴护膝。|🛼
+jersey|运动衫|jer-sey|He wears his favorite player's jersey every match day.|每逢比赛日他都穿着他最喜欢的球员的球衣。|👕
+cartwheel|侧手翻|cart-wheel|She did a cartwheel across the lawn.|她在草坪上做了一个侧手翻。|🤸‍♀️
+somersault|翻跟头|som-er-sault|He did a somersault off the diving board.|他从跳板上翻了一个跟头。|🤸
+handstand|倒立|hand-stand|Can you do a handstand against the wall?|你能靠墙倒立吗？|🙃

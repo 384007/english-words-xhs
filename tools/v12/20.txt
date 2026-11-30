@@ -1,0 +1,109 @@
+@ v12-past|Yesterday Words (Past Forms)|过去式与过去分词|⏮️
+ate|吃（过去式）||We ate pancakes for breakfast this morning.|今天早上我们吃了煎饼当早餐。|🥞
+eaten|吃（过去分词）|eat-en|Have you eaten your vegetables yet?|你把蔬菜吃完了吗？|🥦
+drank|喝（过去式）||The thirsty horse drank from the river.|口渴的马在河边喝水。|🐴
+drunk|喝（过去分词）||Someone has drunk all the orange juice!|有人把橙汁全喝光了！|🧃
+ran|跑（过去式）||The dog ran after the ball.|狗追着球跑了。|🐕
+swam|游泳（过去式）||We swam in the sea until sunset.|我们在海里一直游到日落。|🏊
+swum|游泳（过去分词）||I have never swum in a lake before.|我以前从没在湖里游过泳。|🏞️
+sang|唱（过去式）||We sang happy birthday to Grandma.|我们给奶奶唱了生日快乐歌。|🎂
+sung|唱（过去分词）||This song has been sung by children for a hundred years.|这首歌被孩子们唱了一百年。|🎶
+rang|响（过去式）||The phone rang in the middle of dinner.|吃晚饭时电话响了。|☎️
+rung|响（过去分词）；梯级||Has the school bell rung yet?|上课铃响了吗？|🔔
+began|开始（过去式）|be-gan|The movie began at seven o'clock.|电影七点开始。|🎬
+begun|开始（过去分词）|be-gun|The rain has begun, so let's go inside.|开始下雨了，我们进屋吧。|🌧️
+broken|破碎的；打破（过去分词）|bro-ken|My kite is broken; can you fix it?|我的风筝坏了，你能修好吗？|🪁
+chosen|选择（过去分词）|cho-sen|Have you chosen a name for the puppy?|你给小狗选好名字了吗？|🐶
+drove|驾驶（过去式）||Dad drove us to the beach on Sunday.|爸爸周日开车带我们去了海边。|🚗
+driven|驾驶（过去分词）|driv-en|I have never driven a go-kart before.|我以前从没开过卡丁车。|🏎️
+flew|飞（过去式）||A bird flew in through the open window.|一只鸟从开着的窗户飞了进来。|🐦
+flown|飞（过去分词）||Have you ever flown in a helicopter?|你坐过直升机吗？|🚁
+forgot|忘记（过去式）|for-got|I forgot my lunch at home today.|我今天把午饭忘在家里了。|🍱
+forgotten|忘记（过去分词）|for-got-ten|Don't worry, I haven't forgotten your birthday.|别担心，我没忘记你的生日。|🎁
+froze|冻结（过去式）||The pond froze during the cold night.|寒冷的夜里池塘结冰了。|🧊
+grew|生长（过去式）||The tiny seed grew into a tall sunflower.|那颗小种子长成了一棵高高的向日葵。|🌻
+grown|生长（过去分词）||Wow, you've grown so much since last summer!|哇，从去年夏天到现在你长高了好多！|📏
+hid|藏（过去式）||The kitten hid inside my shoe.|小猫藏进了我的鞋子里。|👟
+rode|骑（过去式）||We rode our bikes around the lake.|我们绕着湖骑自行车。|🚲
+ridden|骑（过去分词）|rid-den|Have you ever ridden a camel?|你骑过骆驼吗？|🐫
+risen|升起（过去分词）|ris-en|The sun had already risen when I woke up.|我醒来时太阳已经升起来了。|🌅
+shook|摇（过去式）||The dog shook water all over us.|狗把水甩得我们一身都是。|🐕
+shaken|摇（过去分词）|shak-en|Shake the bottle well; it hasn't been shaken yet.|好好摇一摇瓶子，还没摇过呢。|🧴
+spoken|说（过去分词）|spo-ken|English is spoken in many countries.|很多国家都说英语。|🌍
+stole|偷（过去式）||The seagull stole my chips!|海鸥偷走了我的薯条！|🐦
+stolen|偷（过去分词）|sto-len|My bike was stolen from outside the shop.|我的自行车在商店外面被偷了。|🚲
+threw|扔（过去式）||He threw the stick into the pond for the dog.|他把棍子扔进池塘让狗去捡。|🦴
+thrown|扔（过去分词）||The ball was thrown over the fence again.|球又被扔到篱笆外面去了。|⚾
+wore|穿（过去式）||She wore her new red boots to school.|她穿着新的红靴子去上学。|👢
+worn|穿（过去分词）；用旧的||My favorite jeans are worn at the knees.|我最喜欢的牛仔裤膝盖处磨破了。|👖
+woke|醒（过去式）||I woke up early because of the birds.|鸟叫声让我很早就醒了。|🐦
+woken|醒（过去分词）|wo-ken|The baby has woken up from her nap.|宝宝午睡醒了。|👶
+written|写（过去分词）|writ-ten|This book was written by a ten-year-old girl.|这本书是一个十岁女孩写的。|📖
+fought|打架（过去式）||The two kittens fought over a toy mouse.|两只小猫为一只玩具老鼠打了起来。|🐱
+caught|抓住（过去式）||I caught the ball with one hand!|我用一只手接住了球！|⚾
+taught|教（过去式）||Grandpa taught me how to whistle.|爷爷教会了我吹口哨。|😗
+built|建造（过去式）||We built a snowman taller than Dad.|我们堆了一个比爸爸还高的雪人。|⛄
+sent|发送（过去式）||I sent Grandma a photo of my drawing.|我给奶奶发了一张我画的画的照片。|📩
+spent|花费（过去式）||We spent the whole afternoon at the zoo.|我们在动物园待了一整个下午。|🦁
+lent|借出（过去式）||My friend lent me his comic book.|我的朋友把他的漫画书借给了我。|📚
+meant|意思是（过去式）||Sorry, I meant to call you yesterday.|对不起，我昨天本想给你打电话的。|📞
+slept|睡（过去式）||The puppy slept on my bed all night.|小狗整晚都睡在我的床上。|🐶
+swept|扫（过去式）||Mom swept the leaves off the porch.|妈妈把门廊上的落叶扫掉了。|🍂
+wept|哭泣（过去式）||The princess wept when her bird flew away.|鸟儿飞走时公主哭了。|👸
+dealt|处理；发牌（过去式）||Grandma dealt the cards for another game.|奶奶又发了一局牌。|🃏
+knelt|跪（过去式）||He knelt down to tie his shoelace.|他跪下来系鞋带。|🧎
+dreamt|梦见（过去式）||I dreamt I could fly over the city.|我梦见自己能在城市上空飞翔。|💭
+burnt|烧焦的；烧（过去式）||Oops, the toast is burnt again.|哎呀，吐司又烤焦了。|🍞
+learnt|学（过去式，英）||I learnt to ride a bike when I was five.|我五岁时学会了骑自行车。|🚲
+lit|点燃（过去式）||Dad lit the candles on the cake.|爸爸点燃了蛋糕上的蜡烛。|🕯️
+slid|滑（过去式）||The penguin slid down the icy hill on its belly.|企鹅肚皮贴地从冰坡上滑了下来。|🐧
+bitten|咬（过去分词）|bit-ten|I've been bitten by mosquitoes all over my legs.|我的腿上被蚊子咬得到处都是包。|🦟
+fed|喂（过去式）||We fed the ducks at the pond.|我们在池塘边喂了鸭子。|🦆
+led|带领（过去式）||The teacher led us to the art room.|老师带我们去了美术室。|🧑‍🏫
+sped|疾驰（过去式）||The fire engine sped down the street.|消防车在街上飞驰而过。|🚒
+fled|逃跑（过去式）||The mice fled when the cat walked in.|猫一进来老鼠就逃了。|🐭
+bled|流血（过去式）||My nose bled a little after I bumped it.|我撞到鼻子后流了点血。|🩸
+met|遇见（过去式）||I met my best friend on the first day of school.|我在开学第一天认识了我最好的朋友。|🤝
+sat|坐（过去式）||The cat sat on my homework.|猫坐在我的作业上。|🐈
+spat|吐（过去式）||The baby spat out the green peas.|宝宝把青豆吐了出来。|🫛
+stood|站（过去式）||We stood in line for the roller coaster.|我们排队等着坐过山车。|🎢
+understood|理解（过去式）|un-der-stood|I finally understood the math problem.|我终于弄懂了那道数学题。|💡
+struck|击打（过去式）||Lightning struck the tall tree.|闪电击中了那棵高树。|⚡
+stuck|卡住的||My head got stuck in the sweater!|我的头卡在毛衣里了！|😵
+hung|悬挂（过去式）||We hung our paintings on the wall.|我们把画挂在了墙上。|🖼️
+swung|摆动（过去式）||The monkey swung from tree to tree.|猴子在树与树之间荡来荡去。|🐒
+dug|挖（过去式）||The dog dug a big hole in the garden.|狗在花园里挖了个大洞。|🕳️
+spun|旋转（过去式）||The ballerina spun around on her toes.|芭蕾舞演员踮着脚尖旋转。|🩰
+paid|支付（过去式）||Dad paid for the tickets with his phone.|爸爸用手机付了票钱。|📱
+laid|放置；下蛋（过去式）||The hen laid a brown egg.|母鸡下了一个棕色的蛋。|🥚
+sold|卖（过去式）||We sold all our cupcakes in an hour.|我们一个小时就把纸杯蛋糕卖光了。|🧁
+bound|一定会；捆绑的||Leave the gate open and the dog is bound to escape.|大门开着，狗肯定会跑掉。|🐕
+heard|听见（过去式）||Did you hear that? I heard a noise in the kitchen.|你听到了吗？我听到厨房里有声音。|👂
+beaten|打败（过去分词）|beat-en|Our team has never been beaten at home.|我们队在主场从没输过。|🏆
+fallen|落下（过去分词）|fall-en|All the leaves have fallen off the tree.|树上的叶子全落光了。|🍂
+blew|吹（过去式）||She blew out all the candles in one go.|她一口气吹灭了所有蜡烛。|🎂
+blown|吹（过去分词）||The roof was blown off in the storm.|屋顶在暴风雨中被吹掉了。|🌪️
+drew|画（过去式）||My sister drew a picture of our family.|我妹妹画了一张我们全家的画。|🖍️
+drawn|画（过去分词）||Who has drawn on the wall?|谁在墙上画画了？|🖌️
+tore|撕（过去式）||He tore open the letter with excitement.|他兴奋地撕开了信。|✉️
+torn|撕破的||My favorite book has a torn page.|我最喜欢的书有一页撕破了。|📖
+swore|发誓（过去式）||He swore he would keep the secret.|他发誓会保守秘密。|🤫
+sworn|发誓（过去分词）||The knights have sworn to protect the king.|骑士们已宣誓保护国王。|🛡️
+sank|下沉（过去式）||The toy boat sank to the bottom of the bath.|玩具船沉到了浴缸底。|🛁
+sunk|下沉（过去分词）||The old ship has sunk to the sea floor.|那艘旧船已经沉到了海底。|🚢
+sprang|跳（过去式）||The cat sprang onto the table.|猫一下跳到了桌子上。|🐈
+stank|发臭（过去式）||The fridge stank of old fish.|冰箱里有一股臭鱼味。|🐟
+stung|刺痛（过去式）||A bee stung me on the arm.|一只蜜蜂蛰了我的胳膊。|🐝
+shone|照耀（过去式）||The sun shone all day at the beach.|海边阳光灿烂了一整天。|☀️
+shrank|缩小（过去式）||My T-shirt shrank in the dryer.|我的T恤在烘干机里缩水了。|👕
+forgave|原谅（过去式）|for-gave|She forgave her brother for eating her chocolate.|她原谅了哥哥吃了她的巧克力。|🍫
+forgiven|原谅（过去分词）|for-giv-en|Don't worry, you're forgiven.|别担心，我原谅你了。|🤗
+mistook|误认（过去式）|mis-took|I mistook the salt for sugar!|我把盐错当成糖了！|🧂
+mistaken|错误的；误认（过去分词）|mis-tak-en|If I'm not mistaken, that's your bag.|如果我没弄错的话，那是你的包。|👜
+overslept|睡过头（过去式）|o-ver-slept|I overslept and missed the bus.|我睡过头，错过了公交车。|⏰
+overheard|无意中听到（过去式）|o-ver-heard|I overheard Mom talking about a surprise.|我无意中听到妈妈在说一个惊喜。|👂
+undid|解开（过去式）|un-did|He undid the knot with his teeth.|他用牙齿解开了绳结。|🪢
+undone|解开的；未完成的|un-done|Your shoelace has come undone.|你的鞋带松开了。|👟
+withdrew|退出；取款（过去式）|with-drew|She withdrew from the race because of her ankle.|她因为脚踝受伤退出了比赛。|🏃‍♀️
+bent|弯曲（过去式）；弯的||I bent the spoon by accident.|我不小心把勺子弄弯了。|🥄
+lain|躺（过去分词）||The old letter had lain in the drawer for years.|那封旧信在抽屉里放了很多年。|✉️

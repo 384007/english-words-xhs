@@ -1,0 +1,75 @@
+@ v12-people|People Around Us|身边的人|👥
+agent|代理人；特工|a-gent|The secret agent wore dark glasses.|那个特工戴着墨镜。|🕶️
+boyfriend|男朋友|boy-friend|My sister's boyfriend helped us move the sofa.|我姐姐的男朋友帮我们搬沙发。|👫
+girlfriend|女朋友|girl-friend|My uncle brought his girlfriend to dinner.|我叔叔带他的女朋友来吃晚饭。|👫
+bride|新娘||The bride wore a long white dress.|新娘穿着一件白色长裙。|👰
+citizen|公民|cit-i-zen|Every citizen can vote when they are eighteen.|每个公民到十八岁都可以投票。|🗳️
+companion|同伴|com-pan-ion|My dog is my best companion on walks.|散步时我的狗是我最好的伙伴。|🐕
+daddy|爸爸（儿语）|dad-dy|Daddy, can you read me one more story?|爸爸，能再给我读一个故事吗？|👨
+mum|妈妈（英）||Mum, where are my football boots?|妈妈，我的足球鞋在哪儿？|👩
+mommy|妈妈（美，儿语）|mom-my|Mommy, look at the rainbow!|妈妈，快看彩虹！|🌈
+granny|奶奶；外婆|gran-ny|Granny bakes the best apple pie.|奶奶烤的苹果派最好吃。|👵
+gramps|爷爷（口语）||Gramps fell asleep with the newspaper on his face.|爷爷脸上盖着报纸睡着了。|👴
+nanny|保姆|nan-ny|Our nanny takes us to the park after school.|放学后保姆带我们去公园。|🧑‍🍼
+orphan|孤儿|or-phan|The story is about an orphan who finds a magic key.|这个故事讲的是一个孤儿找到了一把魔法钥匙。|🗝️
+widow|寡妇|wid-ow|The kind widow lived alone with her cats.|那位善良的寡妇和她的猫独自生活。|🐈
+hostess|女主人|host-ess|The hostess welcomed every guest at the door.|女主人在门口欢迎每一位客人。|🙋‍♀️
+fellow|家伙；同伴|fel-low|He's a friendly fellow who loves to chat.|他是个友善的家伙，很喜欢聊天。|🙂
+folks|人们；家人||Hi, folks, welcome to the show!|大家好，欢迎收看节目！|👋
+gang|一伙||The gang of kids built a fort in the woods.|那群孩子在树林里搭了一个堡垒。|🏕️
+genius|天才|gen-ius|You fixed the robot? You're a genius!|你修好了机器人？你真是个天才！|🧠
+gentleman|绅士|gen-tle-man|The old gentleman tipped his hat to us.|那位老先生向我们抬了抬帽子致意。|🎩
+lady|女士||A lady with a big hat sat in front of me.|一位戴大帽子的女士坐在我前面。|👒
+guy|家伙||That guy just did a backflip on his bike!|那个家伙刚骑车做了个后空翻！|🚴
+infant|婴儿|in-fant|The infant slept in her mother's arms.|婴儿在妈妈怀里睡着了。|👶
+lad|小伙子||The young lad delivered newspapers on his bike.|那个小伙子骑车送报纸。|🚲
+lass|姑娘||The lass in the story could talk to horses.|故事里的那个姑娘能和马说话。|🐴
+leader|领导者|lead-er|Follow the leader and copy what she does.|跟着领头人，模仿她的动作。|🚩
+master|主人；精通|mas-ter|The dog ran happily to its master.|狗开心地跑向它的主人。|🐕
+member|成员|mem-ber|I'm a member of the school chess club.|我是学校国际象棋俱乐部的成员。|♟️
+mister|先生|mis-ter|Hey, mister, you dropped your wallet!|喂，先生，你的钱包掉了！|👛
+mrs|夫人（已婚女士称呼）||Mrs Green gave us apples from her tree.|格林太太给了我们她家树上的苹果。|🍏
+mr|先生（称呼）||Mr Brown is our new science teacher.|布朗先生是我们新来的科学老师。|👨‍🏫
+newcomer|新来的人|new-com-er|The newcomer sat alone, so we invited her to play.|新来的同学一个人坐着，所以我们邀请她一起玩。|👋
+opponent|对手|op-po-nent|Shake hands with your opponent after the match.|比赛后和对手握握手。|🤝
+pedestrian|行人|pe-des-tri-an|Drivers must stop for pedestrians.|司机必须给行人让路。|🚶
+population|人口|pop-u-la-tion|The population of our town is about ten thousand.|我们镇的人口大约一万。|🏘️
+prisoner|囚犯|pris-on-er|The prisoner escaped through a tunnel.|囚犯通过一条地道逃走了。|⛓️
+public|公众；公共的|pub-lic|The library is open to the public on Sundays.|图书馆周日向公众开放。|📚
+rival|对手|ri-val|The two schools are old rivals in football.|这两所学校是足球场上的老对手。|⚽
+royalty|王室成员|roy-al-ty|The crowd waved flags when the royalty passed by.|王室成员经过时，人群挥舞着旗子。|👑
+scout|童子军；侦察||My brother earned a badge in the scouts.|我哥哥在童子军里获得了一枚徽章。|⛺
+sir|先生（尊称）||Excuse me, sir, is this seat free?|打扰一下，先生，这个座位有人吗？|🙋
+madam|女士（尊称）|mad-am|Can I help you, madam?|女士，需要帮忙吗？|🙋‍♀️
+stepmother|继母|step-moth-er|In the story, the stepmother is actually very kind.|在这个故事里，继母其实很善良。|👩
+stepfather|继父|step-fa-ther|My stepfather taught me how to fish.|我的继父教我钓鱼。|🎣
+stepsister|继姐妹|step-sis-ter|My stepsister and I share a bedroom.|我和继妹共用一间卧室。|👧
+stepbrother|继兄弟|step-broth-er|My stepbrother is great at video games.|我的继兄电子游戏打得很好。|🎮
+teenager|青少年|teen-ag-er|My cousin is a teenager who loves skateboarding.|我表哥是个爱玩滑板的青少年。|🛹
+victim|受害者|vic-tim|The victim of the prank laughed too.|被恶作剧捉弄的人也笑了。|😂
+visitor|访客|vis-i-tor|We have a visitor; someone is at the door.|有客人来了，有人在门口。|🚪
+volunteer|志愿者|vol-un-teer|Volunteers helped clean up the beach.|志愿者们帮忙清理了海滩。|🧹
+witness|目击者|wit-ness|Was there a witness when the window broke?|窗户打破时有人看到了吗？|👀
+youth|青年；青春||The youth club meets every Friday night.|青年俱乐部每周五晚上聚会。|🧑‍🤝‍🧑
+boyhood|童年（男孩）|boy-hood|Grandpa often talks about his boyhood on the farm.|爷爷经常谈起他在农场的童年。|🚜
+childhood|童年|child-hood|My childhood toys are in a box in the attic.|我童年的玩具都放在阁楼的一个箱子里。|🧸
+marriage|婚姻|mar-riage|My grandparents have a long, happy marriage.|我的祖父母婚姻长久又幸福。|💑
+funeral|葬礼|fu-ner-al|We held a little funeral for our goldfish.|我们为金鱼办了一场小小的葬礼。|🐟
+birth|出生||The birth of the baby elephant was big news.|小象的出生成了大新闻。|🐘
+death|死亡||The death of the old tree made everyone sad.|老树的枯死让大家都很难过。|🌳
+lifetime|一生|life-time|This is a once-in-a-lifetime trip!|这是一次千载难逢的旅行！|✈️
+generation|一代人|gen-er-a-tion|This recipe has been in our family for three generations.|这个食谱在我们家传了三代。|👪
+ancestor|祖先|an-ces-tor|Our ancestors came from a small village.|我们的祖先来自一个小村庄。|🌳
+descendant|后代|de-scend-ant|The king's descendants still live in the castle.|国王的后代仍住在城堡里。|🏰
+community|社区|com-mu-ni-ty|The whole community came to the street party.|整个社区都来参加了街头派对。|🏘️
+society|社会|so-ci-e-ty|Kindness makes society a better place.|善良让社会变得更美好。|🤝
+nation|国家；民族|na-tion|The whole nation watched the final on TV.|全国人民都在电视上看了决赛。|📺
+habit|习惯|hab-it|Biting your nails is a bad habit.|咬指甲是个坏习惯。|💅
+manners|礼貌|man-ners|Good manners mean saying please and thank you.|有礼貌就是要说“请”和“谢谢”。|🙏
+character|角色；性格|char-ac-ter|Who is your favorite cartoon character?|你最喜欢的动画角色是谁？|🦸
+personality|个性|per-son-al-i-ty|Our cat has a big personality.|我们的猫个性十足。|😼
+reputation|名声|rep-u-ta-tion|The bakery has a reputation for the best bread in town.|这家面包店以全镇最好吃的面包闻名。|🥖
+relationship|关系|re-la-tion-ship|I have a great relationship with my cousins.|我和表兄妹们关系很好。|💞
+friendship|友谊|friend-ship|Their friendship began in kindergarten.|他们的友谊从幼儿园就开始了。|🤝
+partnership|合作关系|part-ner-ship|The two shops formed a partnership.|这两家店建立了合作关系。|🤝
+membership|会员资格|mem-ber-ship|My membership card gets me into the pool for free.|我的会员卡可以让我免费进泳池。|💳

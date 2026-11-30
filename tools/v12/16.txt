@@ -1,0 +1,91 @@
+@ v12-town|Town & Travel 2|城镇与出行 2|🏙️
+lane|小巷；车道||We live at the end of a quiet lane.|我们住在一条安静小巷的尽头。|🛣️
+sidewalk|人行道|side-walk|Ride your scooter on the sidewalk, not the road.|在人行道上骑滑板车，不要上马路。|🛴
+pavement|人行道（英）|pave-ment|The pavement was covered in fallen leaves.|人行道上铺满了落叶。|🍂
+crosswalk|人行横道|cross-walk|Always use the crosswalk to cross the street.|过马路一定要走人行横道。|🚸
+neighborhood|街坊；社区|neigh-bor-hood|Everyone in our neighborhood knows our dog.|我们社区的每个人都认识我们家的狗。|🏘️
+butcher|肉店老板|butch-er|Mom bought some sausages from the butcher.|妈妈从肉铺买了些香肠。|🥩
+diner|小餐馆|din-er|We had milkshakes at the diner on Main Street.|我们在主街的小餐馆喝了奶昔。|🍔
+post|邮寄；邮件；柱子||I'll post the birthday card tomorrow.|我明天把生日卡寄出去。|📮
+gas|汽油；气体||We need to stop for gas before the long drive.|开长途之前我们得停下来加油。|⛽
+lot|停车场；许多||The parking lot was full, so we parked on the street.|停车场满了，所以我们停在了街上。|🅿️
+expensive|昂贵的|ex-pen-sive|That toy is too expensive; let's look for another.|那个玩具太贵了，我们再找找别的。|💸
+sale|出售；减价||All the winter coats are on sale this week.|这周所有冬季外套都在打折。|🏷️
+discount|折扣|dis-count|Students get a discount at the museum.|学生在博物馆可以享受折扣。|💲
+receipt|收据|re-ceipt|Keep the receipt in case you need to return it.|保留收据，以备需要退货。|🧾
+cash|现金||Do you want to pay by cash or card?|你想用现金还是刷卡？|💵
+bill|账单；钞票||The waiter brought us the bill after dessert.|吃完甜点后，服务员给我们拿来了账单。|🧾
+cart|手推车；购物车||Put the milk in the shopping cart.|把牛奶放进购物车。|🛒
+queue|排队；队伍||We had to queue for an hour to ride the roller coaster.|我们排了一个小时的队才坐上过山车。|🚶
+apartment|公寓|a-part-ment|We live in an apartment on the tenth floor.|我们住在十楼的一套公寓里。|🏢
+skyscraper|摩天大楼|sky-scrap-er|From the top of the skyscraper, the cars looked like ants.|从摩天大楼顶上看，汽车就像蚂蚁一样。|🏙️
+hut|小屋||The fishermen sheltered in a hut on the beach.|渔夫们躲进了海滩上的一间小屋。|🛖
+stable|马厩；稳定的|sta-ble|The pony sleeps in a warm stable.|小马睡在温暖的马厩里。|🐴
+warehouse|仓库|ware-house|The toys are stored in a giant warehouse.|这些玩具存放在一个巨大的仓库里。|🏭
+workshop|工作坊；车间|work-shop|We made birdhouses at the weekend workshop.|我们在周末工作坊里做了鸟屋。|🔨
+studio|工作室；演播室|stu-di-o|The singer recorded her song in a studio.|那位歌手在录音棚里录了她的歌。|🎙️
+reception|接待处；招待会|re-cep-tion|Ask at reception for the key to your room.|到前台去领你的房间钥匙。|🛎️
+staircase|楼梯|stair-case|The castle has a long spiral staircase.|城堡里有一段长长的旋转楼梯。|🌀
+corridor|走廊|cor-ri-dor|Please walk, don't run, in the corridor.|在走廊里请慢慢走，不要跑。|🚶
+doorway|门口|door-way|The cat sat in the doorway and wouldn't move.|猫坐在门口，就是不肯动。|🚪
+balcony|阳台|bal-co-ny|We grow tomatoes on our balcony.|我们在阳台上种西红柿。|🍅
+terrace|露台；排屋|ter-race|We had breakfast on the hotel terrace.|我们在酒店的露台上吃早餐。|☕
+patio|天井；露台|pat-i-o|Dad set up the grill on the patio.|爸爸在露台上支起了烤架。|🍖
+cellar|地窖|cel-lar|We keep potatoes in the cool cellar.|我们把土豆放在凉爽的地窖里。|🥔
+loft|阁楼||My bedroom is in the loft at the top of the house.|我的卧室在房子顶层的阁楼里。|🏠
+chamber|房间；室|cham-ber|The treasure was in a secret chamber under the castle.|宝藏在城堡下的一个密室里。|💰
+lounge|休息室；客厅||We waited in the airport lounge.|我们在机场休息室等候。|🛋️
+nursery|托儿所；育儿室|nur-se-ry|My baby brother goes to nursery three days a week.|我弟弟一周去三天托儿所。|🧸
+restroom|洗手间|rest-room|Excuse me, where is the restroom?|打扰一下，洗手间在哪里？|🚻
+pantry|食品储藏室|pan-try|The cookies are on the top shelf in the pantry.|饼干在储藏室最上面的架子上。|🥫
+carport|车棚|car-port|Our bikes are parked under the carport.|我们的自行车停在车棚下。|🚗
+alley|小巷||A cat jumped out of the dark alley.|一只猫从黑暗的小巷里跳了出来。|🐈‍⬛
+freeway|高速公路|free-way|The freeway was busy on Friday evening.|周五晚上高速公路很堵。|🛣️
+motorway|高速公路（英）|mo-tor-way|We stopped at a café on the motorway.|我们在高速公路边的一家咖啡馆停了下来。|🚙
+roundabout|环岛；旋转木马|round-a-bout|Take the second exit at the roundabout.|在环岛处走第二个出口。|🔄
+junction|路口|junc-tion|Turn left at the next junction.|在下一个路口左转。|🔀
+intersection|十字路口|in-ter-sec-tion|There's a big toy shop at the intersection.|十字路口有一家大玩具店。|🚦
+harbour|港口（英）|har-bour|Fishing boats come back to the harbour at dawn.|渔船在黎明时回到港口。|⚓
+pier|码头；栈桥||We ate ice cream at the end of the pier.|我们在栈桥尽头吃冰淇淋。|🌊
+wharf|码头||The ship unloaded boxes at the wharf.|船在码头卸下了箱子。|🚢
+jetty|小码头；防波堤|jet-ty|We fished off the wooden jetty.|我们在木码头上钓鱼。|🎣
+campsite|露营地|camp-site|Our campsite was right next to the lake.|我们的露营地就在湖边。|🏕️
+spa|温泉；水疗||Mom spent a relaxing day at the spa.|妈妈在水疗中心度过了轻松的一天。|🧖‍♀️
+arcade|游戏厅；拱廊|ar-cade|We won tickets at the arcade and got a toy.|我们在游戏厅赢了彩票，换了个玩具。|🕹️
+fairground|露天游乐场|fair-ground|The fairground has a giant Ferris wheel.|露天游乐场里有一座巨大的摩天轮。|🎡
+funfair|游乐场|fun-fair|We won a goldfish at the funfair.|我们在游乐场赢了一条金鱼。|🎠
+carousel|旋转木马|car-ou-sel|She chose a white horse on the carousel.|她在旋转木马上选了一匹白马。|🎠
+rollercoaster|过山车|roll-er-coast-er|I screamed the whole time on the rollercoaster.|坐过山车时我一直在尖叫。|🎢
+booth|货摊；电话亭||We took silly photos in a photo booth.|我们在自拍亭里拍了搞怪照片。|📸
+stall|货摊||She sells flowers at a market stall.|她在市场的摊位上卖花。|💐
+kiosk|小卖部；售货亭|ki-osk|Buy your tickets at the kiosk by the gate.|在门口的售票亭买票。|🎫
+commute|通勤|com-mute|Dad's commute to work takes forty minutes.|爸爸上班通勤要四十分钟。|🚆
+route|路线||This bus route goes past the zoo.|这条公交线路经过动物园。|🗺️
+mile|英里||We walked two miles to the waterfall.|我们走了两英里到瀑布。|🚶
+kilometre|公里（英式）|ki-lo-me-tre|The race is five kilometres long.|这场比赛全长五公里。|🏃
+kilometer|公里|ki-lo-me-ter|The beach is one kilometer from our hotel.|海滩离我们的酒店一公里。|🏖️
+metre|米（英式）|me-tre|The giraffe is almost six metres tall.|这只长颈鹿将近六米高。|🦒
+meter|米；仪表|me-ter|Our pool is twenty-five meters long.|我们的游泳池长二十五米。|🏊
+accident|事故；意外|ac-ci-dent|Sorry, I broke it by accident.|对不起，我不小心把它弄坏了。|💔
+breakdown|故障；崩溃|break-down|We had a breakdown on the way to the beach.|我们去海滩的路上车坏了。|🚗
+tyre|轮胎（英）||The car has a flat tyre.|汽车的一个轮胎瘪了。|🛞
+gear|齿轮；挡位；装备||Put on your swimming gear and let's go!|穿上游泳装备，我们出发吧！|⚙️
+headlight|车头灯|head-light|Turn on the headlights; it's getting dark.|打开车头灯，天快黑了。|🚘
+bonnet|引擎盖；女帽|bon-net|Smoke was coming out from under the bonnet.|烟从引擎盖下面冒了出来。|🚗
+petrol|汽油（英）|pet-rol|The car is almost out of petrol.|汽车快没油了。|⛽
+diesel|柴油|die-sel|Big trucks usually run on diesel.|大卡车通常用柴油。|🚛
+fuel|燃料|fu-el|Rockets need a lot of fuel to reach space.|火箭需要大量燃料才能进入太空。|🚀
+lorry|卡车（英）|lor-ry|A lorry full of sheep drove past.|一辆满载羊的卡车开了过去。|🚚
+trailer|拖车；预告片|trail-er|We watched the trailer for the new cartoon movie.|我们看了新动画电影的预告片。|🎬
+caravan|房车；商队|car-a-van|We spent the summer in a caravan by the sea.|我们在海边的房车里度过了夏天。|🚐
+camper|露营者；露营车|camp-er|The campers sang songs around the fire.|露营者们围着篝火唱歌。|🏕️
+minibus|小型巴士|min-i-bus|A minibus took us from the airport to the hotel.|一辆小巴把我们从机场送到了酒店。|🚐
+glider|滑翔机|glid-er|The glider floated silently over the hills.|滑翔机悄无声息地飘过山丘。|🛩️
+parachute|降落伞|par-a-chute|The parachute opened and he floated down slowly.|降落伞打开了，他慢慢飘落下来。|🪂
+fare|车费||The bus fare is two dollars for children.|儿童的公交车费是两美元。|🎫
+postcard|明信片|post-card|We sent Grandma a postcard from the beach.|我们从海边给奶奶寄了一张明信片。|💌
+guidebook|旅游指南|guide-book|The guidebook says the castle opens at nine.|旅游指南上说城堡九点开门。|📘
+hostel|青年旅社|hos-tel|We stayed in a cheap hostel near the station.|我们住在车站附近一家便宜的旅社。|🛏️
+motel|汽车旅馆|mo-tel|We stopped at a motel for the night.|我们在一家汽车旅馆住了一晚。|🏨
+inn|小旅馆||The travellers rested at a small inn.|旅人们在一家小客栈歇脚。|🏠
+lodge|小屋；山林小屋||We stayed in a wooden lodge in the mountains.|我们住在山里的一间木屋里。|🏔️

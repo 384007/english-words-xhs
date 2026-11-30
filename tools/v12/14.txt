@@ -1,0 +1,75 @@
+@ v12-school|School & Learning 2|学校与学习 2|🏫
+classmate|同学|class-mate|My classmate lent me a pencil today.|今天我的同学借给我一支铅笔。|🧑‍🤝‍🧑
+principal|校长|prin-ci-pal|The principal gave a speech on the first day of school.|开学第一天校长发表了讲话。|🧑‍💼
+pupil|学生；瞳孔|pu-pil|There are thirty pupils in our class.|我们班有三十名学生。|🧒
+math|数学||Math is easier when you draw a picture.|画个图来理解，数学就容易多了。|➗
+history|历史|his-to-ry|In history class, we learned about ancient Egypt.|历史课上我们学了古埃及。|🏺
+geography|地理|ge-og-ra-phy|We use maps a lot in geography.|我们在地理课上经常用地图。|🗺️
+art|美术；艺术||We made clay pots in art class.|我们在美术课上做了陶罐。|🎨
+grammar|语法|gram-mar|Good grammar makes your writing easier to read.|语法正确会让你的文章更好读。|📝
+quiz|小测验||We have a spelling quiz every Friday.|我们每周五都有一次拼写小测验。|❓
+exam|考试|ex-am|I studied hard for my science exam.|我为科学考试努力复习了。|📝
+mark|分数；记号||She got full marks on her math test.|她数学考试得了满分。|💯
+recess|课间休息|re-cess|We play tag outside at recess.|课间休息时我们在外面玩捉人游戏。|🏃
+cafeteria|自助餐厅|caf-e-te-ri-a|We eat lunch together in the school cafeteria.|我们在学校餐厅一起吃午饭。|🍽️
+hall|大厅；礼堂||The whole school met in the hall for the concert.|全校在礼堂集合看演出。|🏛️
+schoolbag|书包|school-bag|My schoolbag is too heavy with all these books.|装了这么多书，我的书包太重了。|🎒
+worksheet|练习题纸|work-sheet|Finish the worksheet before you go out to play.|做完练习题再出去玩。|📄
+diary|日记|di-a-ry|I write in my diary every night before bed.|我每晚睡前写日记。|📔
+whiteboard|白板|white-board|The teacher drew a map on the whiteboard.|老师在白板上画了一张地图。|🧑‍🏫
+badge|徽章||I got a gold badge for good reading.|我因为阅读好得了一枚金徽章。|🏅
+buddy|伙伴|bud-dy|My reading buddy helps me with hard words.|我的阅读伙伴帮我认难词。|🤝
+pal|朋友||This is my pal Sam from next door.|这是我的朋友山姆，住在隔壁。|👋
+bully|欺负人的人；欺负|bul-ly|Tell a teacher if someone tries to bully you.|如果有人想欺负你，要告诉老师。|🚫
+lend|借出||Can you lend me your ruler for a minute?|你能借我用一下尺子吗？|📏
+absent|缺席的|ab-sent|Tom was absent today because he had a cold.|汤姆今天没来，因为他感冒了。|🤒
+alphabet|字母表|al-pha-bet|My little sister can sing the whole alphabet.|我妹妹能把字母歌整首唱下来。|🔤
+sentence|句子|sen-tence|Start every sentence with a capital letter.|每个句子都要以大写字母开头。|✍️
+paragraph|段落|par-a-graph|Read the first paragraph out loud.|把第一段大声读出来。|📃
+chapter|章节|chap-ter|We read one chapter of the book every night.|我们每晚读这本书的一章。|📖
+title|标题||What's the title of your story?|你的故事题目是什么？|🏷️
+poem|诗|po-em|I wrote a poem about the sea for my grandma.|我给奶奶写了一首关于大海的诗。|📜
+poetry|诗歌|po-et-ry|We had a poetry reading in the library.|我们在图书馆举办了诗歌朗诵会。|🎙️
+novel|小说|nov-el|She finished the whole novel in two days.|她两天就读完了整本小说。|📕
+fiction|小说；虚构|fic-tion|Is this book fiction or a true story?|这本书是虚构的还是真实的故事？|📚
+atlas|地图册|at-las|Look up Brazil in the atlas.|在地图册里查一查巴西。|🗺️
+encyclopedia|百科全书|en-cy-clo-pe-di-a|The encyclopedia has a page about every animal.|百科全书里每种动物都有一页介绍。|📚
+vocabulary|词汇|vo-cab-u-lar-y|Reading cartoons helps build your vocabulary.|看动画片有助于扩大词汇量。|🔠
+definition|定义|def-i-ni-tion|Look up the definition in the dictionary.|在词典里查一查它的定义。|📖
+revision|复习；修改|re-vi-sion|We did a week of revision before the test.|考试前我们复习了一周。|🔁
+assignment|作业；任务|as-sign-ment|Our assignment is to build a model volcano.|我们的作业是做一个火山模型。|🌋
+essay|文章；论文|es-say|I wrote an essay about my summer holiday.|我写了一篇关于暑假的作文。|📝
+classwork|课堂作业|class-work|Finish your classwork quietly, please.|请安静地完成课堂作业。|📄
+term|学期；术语||The new term starts in September.|新学期九月开始。|📅
+semester|学期|se-mes-ter|My brother is taking art this semester.|我哥哥这学期选了美术课。|🗓️
+timetable|时间表；课程表|time-ta-ble|Check the timetable to see when PE is.|看看课程表上体育课是什么时候。|📋
+register|登记；点名册|reg-is-ter|The teacher calls the register every morning.|老师每天早上点名。|📋
+attendance|出勤|at-tend-ance|Our class won a prize for perfect attendance.|我们班因为全勤得了奖。|✅
+graduation|毕业|grad-u-a-tion|We threw our hats in the air at graduation.|毕业典礼上我们把帽子抛向空中。|🎓
+certificate|证书|cer-tif-i-cate|I got a certificate for finishing the swimming course.|我完成游泳课程后得到了一张证书。|📜
+college|大学；学院|col-lege|My cousin is going to college next year.|我表姐明年要上大学。|🎓
+university|大学|u-ni-ver-si-ty|Mom studied music at university.|妈妈在大学学的是音乐。|🏛️
+campus|校园|cam-pus|The university campus has a big lake.|那所大学的校园里有一个大湖。|🌳
+professor|教授|pro-fes-sor|The professor showed us a real meteorite.|教授给我们看了一块真正的陨石。|👨‍🏫
+tutor|家庭教师|tu-tor|My tutor helps me with English on Saturdays.|我的家教每周六辅导我英语。|🧑‍🏫
+lecturer|讲师|lec-tur-er|The lecturer spoke about ocean animals.|讲师讲了海洋动物的知识。|🎤
+lecture|讲座|lec-ture|We went to a lecture about dinosaurs at the museum.|我们去博物馆听了一场关于恐龙的讲座。|🦕
+seminar|研讨会|sem-i-nar|Dad is at a seminar for work all day.|爸爸一整天都在参加工作研讨会。|💼
+course|课程；过程||She's taking a cooking course this summer.|她今年夏天在上烹饪课。|👩‍🍳
+module|模块；单元|mod-ule|We finished the first module of the science book.|我们学完了科学书的第一单元。|📦
+topic|话题；主题|top-ic|The topic of today's talk is healthy food.|今天讲座的主题是健康食品。|💬
+theme|主题||The theme of the party was under the sea.|这次派对的主题是海底世界。|🐠
+algebra|代数|al-ge-bra|My big sister is learning algebra in high school.|我姐姐在高中学代数。|✖️
+geometry|几何|ge-om-e-try|In geometry, we learned about circles and angles.|在几何课上我们学了圆和角。|📐
+arithmetic|算术|a-rith-me-tic|Counting your pocket money is simple arithmetic.|数零花钱是简单的算术。|🧮
+subtraction|减法|sub-trac-tion|Ten take away four is a subtraction problem.|十减四是一道减法题。|➖
+multiplication|乘法|mul-ti-pli-ca-tion|I practiced my multiplication tables in the car.|我在车上练习了乘法口诀。|✖️
+division|除法；部门|di-vi-sion|We used division to share the sweets equally.|我们用除法把糖果平均分了。|➗
+fraction|分数|frac-tion|Half a pizza is the fraction one over two.|半个披萨就是二分之一。|🍕
+decimal|小数|dec-i-mal|Put the decimal point in the right place.|把小数点放在正确的位置。|🔢
+equation|方程式|e-qua-tion|Can you solve this equation without a calculator?|你能不用计算器解这个方程吗？|🧮
+graph|图表||The graph shows how much it rained each month.|这张图表显示每个月的降雨量。|📈
+chart|图表||We made a chart of our favorite fruits.|我们做了一张最喜欢的水果的图表。|📊
+column|列；柱||Write the answers in the second column.|把答案写在第二列。|📋
+sum|总和；算术题||The sum of five and seven is twelve.|五加七的和是十二。|➕
+digit|数字（0-9）|dig-it|My phone number has eleven digits.|我的电话号码有十一位数字。|🔢

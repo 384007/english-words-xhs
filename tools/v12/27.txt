@@ -1,0 +1,68 @@
+@ v12-things|Stuff & Materials|物品与材料|📦
+item|物品；一项|i-tem|Each item in the shop costs one dollar.|店里每件商品都是一美元。|🏷️
+bit|一点；小块||Can I have a bit of your chocolate?|能给我一点你的巧克力吗？|🍫
+pile|一堆||There's a pile of laundry on my bed.|我床上有一堆要洗的衣服。|👕
+bundle|捆；包|bun-dle|The baby was a little bundle in a blue blanket.|宝宝裹在蓝毯子里，小小的一团。|👶
+set|一套；放置||I got a new set of paints for my birthday.|我生日时得到了一套新颜料。|🎨
+kit|成套工具||Keep a first-aid kit in the car.|在车里放一个急救包。|🧰
+packet|小包|pack-et|Open a packet of seeds and plant them.|打开一包种子把它们种下。|🌱
+parcel|包裹|par-cel|A parcel arrived for you this morning.|今天早上你有一个包裹到了。|📦
+package|包裹|pack-age|The package was wrapped in brown paper.|包裹用牛皮纸包着。|📦
+container|容器|con-tain-er|Put the leftovers in a plastic container.|把剩饭菜放进塑料容器里。|🥡
+cork|软木塞||The cork popped out of the bottle.|软木塞从瓶子里蹦了出来。|🍾
+envelope|信封|en-ve-lope|Write the address on the front of the envelope.|把地址写在信封正面。|✉️
+symbol|符号|sym-bol|The heart is a symbol of love.|心形是爱的象征。|❤️
+angle|角度||Take the photo from a different angle.|换个角度拍照。|📐
+surface|表面|sur-face|The surface of the lake was as smooth as glass.|湖面像玻璃一样光滑。|🏞️
+layer|层|lay-er|The cake has three layers of chocolate.|这个蛋糕有三层巧克力。|🍰
+thread|线|thread|I need a needle and thread to fix my sleeve.|我需要针和线来补袖子。|🧵
+wire|电线；金属丝||Don't touch that wire; it might be dangerous.|别碰那根电线，可能有危险。|⚡
+chain|链子||The bike chain came off again.|自行车链子又掉了。|⛓️
+bolt|螺栓；门闩；闪电||A bolt of lightning lit up the sky.|一道闪电照亮了天空。|⚡
+nut|坚果；螺母||The squirrel cracked open a nut.|松鼠把一颗坚果嗑开了。|🥜
+knob|旋钮；门把||Turn the knob to make the radio louder.|转动旋钮让收音机的声音变大。|🎛️
+pipe|管子||A pipe burst under the kitchen sink.|厨房水槽下的一根水管爆了。|🚰
+hose|水管||Dad washed the car with the garden hose.|爸爸用花园的水管洗车。|🚿
+barrel|桶|bar-rel|The pirates rolled a barrel onto the ship.|海盗们把一个桶滚上了船。|🛢️
+tissue|纸巾；组织|tis-sue|Can I have a tissue? My nose is running.|能给我一张纸巾吗？我流鼻涕了。|🤧
+fabric|布料|fab-ric|She chose a soft blue fabric for the curtains.|她为窗帘选了一块柔软的蓝色布料。|🧵
+plastic|塑料|plas-tic|Try not to use plastic bags.|尽量不要用塑料袋。|♻️
+rubber|橡胶|rub-ber|My boots are made of rubber.|我的靴子是橡胶做的。|🥾
+metal|金属|met-al|The metal slide was hot in the sun.|金属滑梯被太阳晒得很烫。|🛝
+steel|钢||The bridge is made of strong steel.|这座桥是用坚固的钢建成的。|🌉
+copper|铜|cop-per|Old pennies were made of copper.|旧硬币是用铜做的。|🪙
+wood|木头；树林||The table is made of dark wood.|这张桌子是深色木头做的。|🪵
+cardboard|硬纸板|card-board|We built a robot costume out of cardboard.|我们用硬纸板做了一套机器人服装。|📦
+drill|钻；演习||We had a fire drill at school today.|今天学校进行了消防演习。|🚨
+spade|铲子；黑桃||Bring your bucket and spade to the beach.|带上你的小桶和小铲子去海滩。|🏖️
+shovel|铁锹|shov-el|Dad used a shovel to clear the snow.|爸爸用铁锹铲雪。|❄️
+rake|耙子；耙||We raked the leaves into a big pile.|我们把树叶耙成一大堆。|🍂
+axe|斧头||The woodcutter chopped the log with an axe.|樵夫用斧头劈木头。|🪓
+bench|长凳||Let's sit on the bench and eat our ice cream.|我们坐在长凳上吃冰淇淋吧。|🪑
+stool|凳子||I stood on a stool to reach the top shelf.|我站在凳子上去够最高的架子。|🪑
+mat|垫子||Wipe your feet on the mat.|在垫子上擦擦脚。|🧽
+lighter|打火机；更轻的|light-er|Keep the lighter away from children.|把打火机放在孩子够不到的地方。|🔥
+poster|海报|post-er|I have a poster of a rocket on my wall.|我墙上贴着一张火箭海报。|🚀
+coupon|优惠券|cou-pon|Use this coupon to get a free drink.|用这张优惠券可以免费领一杯饮料。|🎟️
+voucher|代金券|vouch-er|I got a book voucher for my birthday.|我生日时收到了一张购书券。|📚
+gigantic|巨大的|gi-gan-tic|A gigantic wave crashed onto the beach.|一个巨浪拍打在海滩上。|🌊
+pointy|尖的|point-y|The witch wore a tall, pointy hat.|女巫戴着一顶高高的尖帽子。|🧙‍♀️
+bumpy|颠簸的|bump-y|The ride down the mountain road was bumpy.|下山的路很颠簸。|🚙
+slimy|黏糊糊的|slim-y|The frog felt cold and slimy.|青蛙摸起来又凉又黏。|🐸
+slippery|滑的|slip-per-y|Be careful, the rocks are slippery.|小心，石头很滑。|⚠️
+damp|潮湿的||My socks are still damp from the rain.|我的袜子被雨淋得还是湿的。|🧦
+noisy|吵闹的|nois-y|The classroom was noisy before the teacher came in.|老师进来之前教室里很吵。|📢
+silent|安静的|si-lent|The forest was silent after the snow fell.|下雪后森林一片寂静。|🌲
+tricky|棘手的|trick-y|This last puzzle is really tricky.|最后这个谜题真的很难。|🧩
+modern|现代的|mod-ern|The new library is big and modern.|新图书馆又大又现代。|🏢
+fancy|花哨的；想要||We went to a fancy restaurant for Mom's birthday.|妈妈生日时我们去了一家高档餐厅。|🍽️
+plain|朴素的；平原||I'd like a plain bagel with nothing on it.|我想要一个什么都不加的原味面包圈。|🥯
+gorgeous|非常漂亮的|gor-geous|What a gorgeous sunset!|多美的日落啊！|🌅
+perfect|完美的|per-fect|This is the perfect day for flying a kite.|今天是放风筝的完美日子。|🪁
+fantastic|极好的|fan-tas-tic|You did a fantastic job on the poster!|你的海报做得太棒了！|🌟
+marvelous|极好的|mar-vel-ous|We had a marvelous time at the circus.|我们在马戏团玩得非常开心。|🎪
+incredible|难以置信的|in-cred-i-ble|The view from the plane was incredible.|从飞机上看到的景色令人难以置信。|✈️
+ordinary|普通的|or-di-nar-y|It looked like an ordinary box, but it was magic.|它看起来像个普通的盒子，其实是魔法盒。|📦
+rare|罕见的||This is a rare butterfly; take a photo!|这是一只罕见的蝴蝶，快拍下来！|🦋
+fake|假的||The pirate's gold coins were fake chocolate ones.|海盗的金币是假的，其实是巧克力。|🍫
+normal|正常的|nor-mal|Is it normal for a puppy to sleep this much?|小狗睡这么多正常吗？|🐶

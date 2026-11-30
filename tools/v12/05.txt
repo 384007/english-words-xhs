@@ -1,0 +1,112 @@
+@ v12-home|Home Life 2|居家生活 2|🏠
+alarm|闹钟；警报|a-larm|My alarm goes off at seven every morning.|我的闹钟每天早上七点响。|⏰
+bedtime|就寝时间|bed-time|It's bedtime, so put your toys away.|该睡觉了，把玩具收起来吧。|🌙
+nap|小睡||The baby takes a nap after lunch.|宝宝午饭后睡个午觉。|😴
+mattress|床垫|mat-tress|We bounced on the new mattress before Mom saw us.|在妈妈看到之前，我们在新床垫上蹦了几下。|🛏️
+sheet|床单；一张||Help me put a clean sheet on the bed.|帮我把干净的床单铺到床上。|🛏️
+duvet|羽绒被|du-vet|I hid under my duvet during the thunderstorm.|雷雨时我躲在羽绒被里。|🛌
+toothbrush|牙刷|tooth-brush|I got a new toothbrush with a dinosaur on it.|我有了一把印着恐龙的新牙刷。|🪥
+toothpaste|牙膏|tooth-paste|Only use a tiny bit of toothpaste.|只要用一点点牙膏就够了。|🦷
+floss|用牙线清洁||The dentist told me to floss every night.|牙医让我每天晚上用牙线。|🦷
+shampoo|洗发水|sham-poo|This shampoo smells like strawberries.|这款洗发水有草莓的味道。|🧴
+laundry|要洗的衣服；洗衣|laun-dry|Put your dirty socks in the laundry basket.|把你的脏袜子放进洗衣篮里。|🧺
+detergent|洗涤剂|de-ter-gent|Add a cup of detergent to the washing machine.|往洗衣机里加一杯洗涤剂。|🧼
+dustpan|簸箕|dust-pan|Sweep the crumbs into the dustpan.|把碎屑扫进簸箕里。|🧹
+trash|垃圾||Can you take out the trash after dinner?|晚饭后你能把垃圾拿出去吗？|🗑️
+garbage|垃圾|gar-bage|The garbage truck comes every Tuesday.|垃圾车每周二来。|🚛
+rubbish|垃圾；废话|rub-bish|Please put your rubbish in the bin.|请把垃圾扔进垃圾桶。|🚮
+recycle|回收利用|re-cy-cle|We recycle all our plastic bottles.|我们把所有塑料瓶都回收利用。|♻️
+chore|家务活||My chore is to feed the cat every morning.|我的家务是每天早上喂猫。|🧽
+mess|乱七八糟||What a mess! Who spilled the cereal?|真是一团糟！谁把麦片洒了？|🥣
+dust|灰尘；除尘||There is dust all over the old piano.|旧钢琴上落满了灰尘。|🌫️
+doorbell|门铃|door-bell|The doorbell rang while I was in the bath.|我在洗澡的时候门铃响了。|🔔
+doormat|门垫|door-mat|Our doormat says "Welcome Home".|我们的门垫上写着“欢迎回家”。|🚪
+porch|门廊||We sat on the porch and watched the rain.|我们坐在门廊上看雨。|🏡
+attic|阁楼|at-tic|Grandma keeps old photos in the attic.|奶奶把旧照片放在阁楼上。|📦
+basement|地下室|base-ment|Dad's workshop is down in the basement.|爸爸的工作间在地下室。|🔨
+driveway|车道|drive-way|We drew chalk pictures on the driveway.|我们在车道上用粉笔画画。|🖍️
+yard|院子||The kids built a snowman in the front yard.|孩子们在前院堆了一个雪人。|⛄
+lawn|草坪||Please keep off the lawn, it was just watered.|请不要踩草坪，刚浇过水。|🌱
+fence|栅栏；篱笆||The puppy squeezed under the fence.|小狗从篱笆下钻了过去。|🐶
+mailbox|邮箱|mail-box|Check the mailbox; your letter might be there.|去看看邮箱，你的信可能到了。|📬
+chimney|烟囱|chim-ney|Smoke curled up from the cottage chimney.|小屋的烟囱里冒出缕缕青烟。|🏠
+cupboard|橱柜|cup-board|The cups are in the cupboard above the sink.|杯子在水槽上方的橱柜里。|🗄️
+blind|百叶窗；盲的||Pull down the blind; the sun is too bright.|把百叶窗拉下来，阳光太刺眼了。|🪟
+cushion|垫子；靠垫|cush-ion|I built a fort out of sofa cushions.|我用沙发靠垫搭了一个堡垒。|🛋️
+couch|长沙发||The whole family squeezed onto the couch.|全家人挤在长沙发上。|🛋️
+armchair|扶手椅|arm-chair|Grandpa fell asleep in his armchair.|爷爷在他的扶手椅上睡着了。|🪑
+bulb|灯泡；球茎||The bulb in the hallway has burned out.|走廊里的灯泡烧坏了。|💡
+dessert|甜点|des-sert|We had apple pie for dessert.|我们的甜点是苹果派。|🥧
+leftovers|剩饭菜|left-o-vers|We ate the leftovers from the party for lunch.|我们午饭吃了派对剩下的饭菜。|🍱
+routine|日常惯例|rou-tine|Brushing my teeth is part of my bedtime routine.|刷牙是我睡前的日常习惯之一。|🗓️
+bedside|床边|bed-side|I keep a glass of water on my bedside table.|我在床头柜上放了一杯水。|🛏️
+bedspread|床罩|bed-spread|The bedspread has little blue flowers on it.|床罩上有蓝色的小花。|🌼
+bookshelf|书架|book-shelf|My bookshelf is full of comic books.|我的书架上摆满了漫画书。|📚
+bunk|上下铺||I sleep on the top bunk and my brother sleeps below.|我睡上铺，弟弟睡下铺。|🛏️
+cot|婴儿床；折叠床||The baby is sleeping peacefully in her cot.|宝宝在婴儿床里安静地睡着。|👶
+crib|婴儿床||We put the crib next to the window.|我们把婴儿床放在窗边。|🍼
+cradle|摇篮|cra-dle|The mother rocked the cradle and sang softly.|妈妈摇着摇篮轻声唱歌。|👶
+dresser|梳妆台；五斗柜|dress-er|My socks are in the top drawer of the dresser.|我的袜子在五斗柜最上面的抽屉里。|🗄️
+footstool|脚凳|foot-stool|Grandma rests her feet on a little footstool.|奶奶把脚放在一个小脚凳上休息。|🪑
+hammock|吊床|ham-mock|Dad swung gently in the hammock under the trees.|爸爸在树下的吊床上轻轻摇晃。|🌴
+headboard|床头板|head-board|I stuck glow-in-the-dark stars on my headboard.|我在床头板上贴了夜光星星。|⭐
+highchair|高脚椅|high-chair|The baby threw peas from her highchair.|宝宝从高脚椅上往外扔豌豆。|🍼
+nightlight|小夜灯|night-light|My little brother can't sleep without his nightlight.|我弟弟没有小夜灯就睡不着。|🌙
+playpen|婴儿围栏|play-pen|The twins played happily in their playpen.|双胞胎在婴儿围栏里玩得很开心。|🧸
+rocking-chair|摇椅|rock-ing-chair|Grandpa reads stories in his old rocking-chair.|爷爷坐在他的旧摇椅上讲故事。|🪑
+wallpaper|墙纸|wall-pa-per|My bedroom wallpaper has rockets and planets.|我卧室的墙纸上有火箭和行星。|🚀
+windowsill|窗台|win-dow-sill|The cat loves to sleep on the sunny windowsill.|猫喜欢在洒满阳光的窗台上睡觉。|🐈
+doorknob|门把手|door-knob|The doorknob is too high for my little sister.|门把手太高了，我妹妹够不着。|🚪
+keyhole|钥匙孔|key-hole|I peeked through the keyhole to see who was there.|我从钥匙孔里偷看是谁在那儿。|🔑
+letterbox|信箱；投信口|let-ter-box|The postman pushed a postcard through the letterbox.|邮递员把一张明信片塞进了投信口。|📮
+peephole|猫眼|peep-hole|Look through the peephole before you open the door.|开门前先从猫眼看一看。|👁️
+skylight|天窗|sky-light|We can see the stars through the skylight.|我们能透过天窗看到星星。|🌌
+banister|楼梯扶手|ban-is-ter|Hold the banister when you go down the stairs.|下楼时扶着扶手。|🪜
+railing|栏杆|rail-ing|Don't lean over the balcony railing.|别把身子探出阳台栏杆。|🚧
+radiator|暖气片|ra-di-a-tor|I hung my wet gloves on the radiator to dry.|我把湿手套挂在暖气片上烘干。|♨️
+thermostat|恒温器|ther-mo-stat|Dad turned up the thermostat because it was cold.|天冷了，爸爸把恒温器调高了。|🌡️
+boiler|锅炉；热水器|boil-er|The boiler broke, so we had no hot water.|热水器坏了，所以我们没有热水。|🔥
+plughole|排水孔|plug-hole|My ring nearly went down the plughole.|我的戒指差点掉进排水孔里。|💍
+sewer|下水道|sew-er|The turtles in the cartoon live in a sewer.|动画片里的乌龟住在下水道里。|🐢
+gutter|排水沟；檐槽|gut-ter|Leaves blocked the gutter on the roof.|树叶把屋顶的檐槽堵住了。|🍂
+drainpipe|排水管|drain-pipe|Rain gushed out of the drainpipe.|雨水从排水管里哗哗地流出来。|🌧️
+sprinkler|洒水器|sprin-kler|The kids ran through the sprinkler on a hot day.|大热天孩子们在洒水器下跑来跑去。|💦
+wheelbarrow|手推车|wheel-bar-row|We used the wheelbarrow to move the dirt.|我们用手推车运土。|🛒
+flowerpot|花盆|flow-er-pot|I planted a sunflower seed in a flowerpot.|我在花盆里种了一颗向日葵种子。|🪴
+birdhouse|鸟屋|bird-house|We built a birdhouse and hung it in the tree.|我们做了一个鸟屋挂在树上。|🐦
+doghouse|狗窝|dog-house|Our dog sleeps in a red doghouse.|我们家的狗睡在一个红色的狗窝里。|🐕
+scarecrow|稻草人|scare-crow|The scarecrow wore an old hat and a checked shirt.|稻草人戴着一顶旧帽子，穿着格子衬衫。|🌾
+clothesline|晾衣绳|clothes-line|Mom hung the wet sheets on the clothesline.|妈妈把湿床单晾在晾衣绳上。|👕
+clothespin|晾衣夹|clothes-pin|Use a clothespin so the socks don't blow away.|用晾衣夹夹住，免得袜子被风吹走。|🧦
+peg|挂钩；夹子||Hang your coat on the peg by the door.|把外套挂在门边的挂钩上。|🧥
+needle|针|nee-dle|Grandma threaded the needle on her first try.|奶奶一次就把线穿进了针眼。|🪡
+thimble|顶针|thim-ble|She wears a thimble so the needle won't hurt her.|她戴着顶针，这样针就不会扎到她。|🧵
+safety-pin|别针|safe-ty-pin|I fixed my torn sleeve with a safety-pin.|我用一枚别针把扯破的袖子别好了。|🧷
+velcro|魔术贴|vel-cro|My little brother's shoes have velcro instead of laces.|我弟弟的鞋用魔术贴代替鞋带。|👟
+sticky-note|便利贴|stick-y-note|Mom left a sticky-note on the fridge for me.|妈妈在冰箱上给我留了一张便利贴。|🗒️
+paperclip|回形针|pa-per-clip|Hold the pages together with a paperclip.|用回形针把这几页夹在一起。|📎
+staple|订书钉；订||Staple your homework pages before you hand them in.|交作业前把几页订起来。|📎
+pushpin|图钉|push-pin|I stuck the map to the wall with a pushpin.|我用图钉把地图钉在墙上。|📌
+thumbtack|图钉|thumb-tack|Watch out, there's a thumbtack on the floor!|小心，地上有颗图钉！|📌
+hole-punch|打孔器|hole-punch|Use the hole-punch so the paper fits in the folder.|用打孔器打孔，纸才能放进文件夹。|🕳️
+felt-tip|毡头笔|felt-tip|I colored the rainbow with felt-tip pens.|我用毡头笔给彩虹涂色。|🖊️
+biro|圆珠笔|bi-ro|Can I borrow a biro to sign this card?|我能借支圆珠笔签这张卡片吗？|🖊️
+watercolour|水彩|wa-ter-col-our|She painted the sunset with watercolours.|她用水彩画了日落。|🎨
+jug|水壶；罐||Pour the lemonade from the jug into the cups.|把壶里的柠檬水倒进杯子里。|🫗
+teacup|茶杯|tea-cup|The doll's teacup is smaller than my thumb.|玩偶的茶杯比我的大拇指还小。|🍵
+sieve|筛子||Shake the flour through a sieve.|用筛子把面粉筛一下。|🥣
+rolling-pin|擀面杖|roll-ing-pin|Flatten the dough with a rolling-pin.|用擀面杖把面团擀平。|🥖
+corkscrew|开瓶器（螺旋）|cork-screw|The waiter opened the bottle with a corkscrew.|服务员用开瓶器打开了瓶子。|🍾
+can-opener|开罐器|can-o-pen-er|We forgot the can-opener on our camping trip!|露营时我们忘带开罐器了！|🥫
+lunchbox|午餐盒|lunch-box|My lunchbox has a sandwich and an apple today.|我的午餐盒里今天有一个三明治和一个苹果。|🍱
+flask|保温瓶；烧瓶||Dad filled a flask with hot cocoa for the hike.|爸爸为远足装了一保温瓶热可可。|☕
+toothpick|牙签|tooth-pick|Grandpa used a toothpick after eating corn.|爷爷吃完玉米后用了根牙签。|🦷
+skewer|烤肉签|skew-er|We put chicken and peppers on a skewer.|我们把鸡肉和青椒串在烤签上。|🍢
+oven-glove|隔热手套|ov-en-glove|Always wear an oven-glove to take out the tray.|拿出烤盘时一定要戴隔热手套。|🧤
+placemat|餐垫|place-mat|Each placemat has a map of the world on it.|每张餐垫上都印着一幅世界地图。|🗺️
+coaster|杯垫|coast-er|Put your drink on a coaster, please.|请把饮料放在杯垫上。|🥤
+tablecloth|桌布|ta-ble-cloth|We spread a checked tablecloth on the grass.|我们在草地上铺了一块格子桌布。|🧺
+ornament|装饰品|or-na-ment|I hung a glass ornament on the tree.|我在树上挂了一个玻璃装饰品。|🎄
+photo-frame|相框|pho-to-frame|There's a photo-frame with our beach picture on my desk.|我桌上有个相框，里面是我们在海滩的照片。|🖼️
+album|相册；专辑|al-bum|Grandma showed us her old wedding album.|奶奶给我们看了她的旧婚礼相册。|📔
+scrapbook|剪贴簿|scrap-book|I glued my concert ticket into my scrapbook.|我把演唱会门票粘进了我的剪贴簿。|📒
