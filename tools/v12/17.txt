@@ -1,0 +1,69 @@
+@ v12-media|Money, Media & Gadgets|金钱、媒体与电子产品|📱
+duty|责任；职责|du-ty|It's my duty to water the plants.|浇花是我的职责。|🪴
+errand|差事|er-rand|Mom sent me on an errand to buy bread.|妈妈派我去买面包。|🏃
+shift|轮班；转移||The nurse works the night shift.|那位护士上夜班。|🌙
+wage|工资||He earns a good wage at the factory.|他在工厂挣的工资不错。|💵
+bonus|奖金；额外的好处|bo-nus|We got a bonus level for finding all the stars.|我们找到所有星星，得到了一个奖励关卡。|⭐
+income|收入|in-come|Selling lemonade gave us a small income.|卖柠檬水给我们带来了一点收入。|🍋
+tax|税||There's a small tax added to the price.|价格里加了一点税。|🧾
+fee|费用||There's no entry fee for children.|儿童不收入场费。|🎟️
+savings|储蓄|sav-ings|I spent my savings on a new bike.|我把积蓄花在了一辆新自行车上。|🐷
+loan|贷款；借出||The bank gave them a loan to buy a house.|银行给了他们一笔买房贷款。|🏦
+debt|债务||He paid back his debt to his brother.|他还清了欠哥哥的钱。|💸
+credit|信用；赞扬|cred-it|She got the credit for the great idea.|这个好主意的功劳归她。|🌟
+account|账户；描述|ac-count|I opened a bank account for my pocket money.|我为零花钱开了一个银行账户。|🏦
+cheque|支票||Grandpa still pays his bills by cheque.|爷爷仍然用支票付账单。|📝
+penny|便士；一分钱|pen-ny|I found a lucky penny on the sidewalk.|我在人行道上捡到一枚幸运的硬币。|🪙
+cent|分（货币）||This sticker costs fifty cents.|这张贴纸五毛钱。|🪙
+dollar|美元|dol-lar|I saved ten dollars for a new book.|我攒了十美元买新书。|💵
+pound|英镑；磅；猛击||The ticket costs five pounds.|这张票五英镑。|💷
+euro|欧元|eu-ro|An ice cream in Paris cost three euros.|在巴黎一个冰淇淋三欧元。|💶
+yuan|元（人民币）|yu-an|This notebook costs eight yuan.|这个笔记本八元。|💴
+refund|退款|re-fund|The shop gave me a refund for the broken toy.|商店为坏掉的玩具给我退了款。|💳
+bargain|便宜货；讨价还价|bar-gain|This jacket was a real bargain at half price.|这件夹克半价，真划算。|🏷️
+staff|员工||The museum staff were very friendly.|博物馆的工作人员非常友好。|👩‍💼
+employee|雇员|em-ploy-ee|Every employee gets a cake on their birthday.|每个员工过生日都会得到一个蛋糕。|🎂
+employer|雇主|em-ploy-er|Her employer let her work from home.|她的雇主让她在家办公。|🏢
+business|生意；企业|busi-ness|My aunt runs a small flower business.|我阿姨经营着一家小花店。|💐
+company|公司；陪伴|com-pa-ny|Dad works for a company that makes toys.|爸爸在一家生产玩具的公司工作。|🏢
+firm|公司；坚定的||The bed is too firm for me.|这张床对我来说太硬了。|🛏️
+industry|工业；行业|in-dus-try|The film industry makes thousands of movies a year.|电影业每年制作数千部影片。|🎬
+brand|品牌||Which brand of cereal do you like best?|你最喜欢哪个牌子的麦片？|🥣
+advert|广告（英）|ad-vert|There was a funny advert for dog food on TV.|电视上有一个有趣的狗粮广告。|📺
+commercial|广告；商业的|com-mer-cial|We skipped the commercials and watched the show.|我们跳过广告直接看节目。|📺
+newspaper|报纸|news-pa-per|Our school was in the newspaper today!|我们学校今天上报纸了！|📰
+magazine|杂志|mag-a-zine|I read a magazine about animals on the plane.|我在飞机上看了一本动物杂志。|📖
+journal|日志；期刊|jour-nal|I keep a nature journal with drawings of birds.|我有一本画着鸟的自然日志。|📓
+headline|头条；标题|head-line|The headline said a whale swam into the harbor.|头条说一头鲸游进了港口。|📰
+broadcast|广播；播放|broad-cast|The game will be broadcast live on TV.|比赛将在电视上现场直播。|📡
+podcast|播客|pod-cast|We listen to a story podcast in the car.|我们在车上听故事播客。|🎧
+blog|博客||My aunt writes a blog about cooking.|我阿姨写一个关于烹饪的博客。|💻
+website|网站|web-site|You can find the game on the school website.|你可以在学校网站上找到这个游戏。|🌐
+online|在线的|on-line|We ordered the birthday cake online.|我们在网上订了生日蛋糕。|💻
+offline|离线的|off-line|This game works offline, so you don't need the internet.|这个游戏可以离线玩，不需要上网。|📴
+tablet|平板电脑；药片|tab-let|My sister reads e-books on her tablet.|我姐姐用平板电脑看电子书。|📱
+laptop|笔记本电脑|lap-top|Dad works on his laptop at the kitchen table.|爸爸在厨房桌上用笔记本电脑工作。|💻
+password|密码|pass-word|Don't tell anyone your password.|不要把你的密码告诉任何人。|🔒
+app|应用程序||This app teaches you to draw animals.|这个应用教你画动物。|📲
+video|视频|vid-e-o|We made a video of our dog doing tricks.|我们拍了一个狗狗表演把戏的视频。|📹
+selfie|自拍|sel-fie|We took a selfie in front of the castle.|我们在城堡前自拍了一张。|🤳
+wifi|无线网络|wi-fi|Does this café have free wifi?|这家咖啡馆有免费无线网吗？|📶
+internet|互联网|in-ter-net|The internet was down, so we played cards.|网断了，所以我们玩起了扑克牌。|🌐
+text|短信；发短信||Text me when you get home.|到家后给我发个短信。|💬
+ringtone|铃声|ring-tone|My phone's ringtone is a cat meowing.|我的手机铃声是猫叫。|🔔
+earphones|耳机|ear-phones|Use earphones so you don't wake the baby.|戴上耳机，别吵醒宝宝。|🎧
+tv|电视||Can we watch TV after we finish our homework?|做完作业我们可以看电视吗？|📺
+channel|频道|chan-nel|Change the channel; this show is boring.|换个频道吧，这个节目很无聊。|📺
+cartoon|动画片；卡通|car-toon|My favorite cartoon is about a talking dog.|我最喜欢的动画片讲的是一只会说话的狗。|📺
+episode|一集|ep-i-sode|Just one more episode, then it's bedtime.|再看一集，然后就睡觉。|🎞️
+movie|电影|mov-ie|Let's make popcorn and watch a movie.|我们做点爆米花，看场电影吧。|🍿
+record|记录；录制|rec-ord|She set a new record for the long jump.|她创造了跳远的新纪录。|🏅
+pause|暂停||Pause the movie, I need to get a drink.|把电影暂停一下，我去拿杯饮料。|⏸️
+rewind|倒回|re-wind|Rewind it, I missed the funny part!|倒回去，我错过了好笑的那段！|⏪
+replay|重播|re-play|Let's replay that goal in slow motion.|我们用慢动作重播一下那个进球。|🔁
+download|下载|down-load|It takes five minutes to download the new game.|下载新游戏需要五分钟。|⬇️
+upload|上传|up-load|He uploaded the photos from our trip.|他上传了我们旅行的照片。|⬆️
+delete|删除|de-lete|Oops, I accidentally deleted my drawing.|哎呀，我不小心把画删了。|🗑️
+print|打印||Can you print the map for our trip?|你能把我们旅行的地图打印出来吗？|🖨️
+printer|打印机|print-er|The printer has run out of ink.|打印机没墨了。|🖨️
+cable|电缆；缆绳|ca-ble|This cable connects the camera to the computer.|这根线把相机连到电脑上。|🔌

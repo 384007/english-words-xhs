@@ -1,0 +1,73 @@
+@ v12-verbs-c|Doing Words C|常用动词 C|⚙️
+omit|省略|o-mit|Don't omit any steps in the recipe.|不要漏掉食谱里的任何一步。|📋
+outline|轮廓；概述|out-line|Draw the outline of the house first.|先画出房子的轮廓。|🏠
+overcome|克服|o-ver-come|With practice, you can overcome your fear of the water.|只要多练习，你就能克服对水的恐惧。|🏊
+participate|参加|par-tic-i-pate|Everyone can participate in the school play.|每个人都可以参加学校的话剧。|🎭
+plunge|跳入；骤降||The kids plunged into the cool pool.|孩子们扑通跳进了凉爽的泳池。|🏊
+pose|摆姿势||Pose with the giraffe and I'll take a picture.|和长颈鹿摆个姿势，我给你拍照。|🦒
+postpone|推迟|post-pone|The match was postponed because of the storm.|比赛因暴风雨推迟了。|⛈️
+proceed|继续进行|pro-ceed|Please proceed to gate five.|请前往五号登机口。|🛫
+promote|促进；提升|pro-mote|She was promoted to team captain.|她被提升为队长。|🏅
+prove|证明||Can you prove that you saw a ghost?|你能证明你看到了鬼吗？|👻
+publish|出版|pub-lish|Her first book was published when she was twelve.|她的第一本书在她十二岁时出版。|📕
+pump|泵；打气||Pump up the tires before we ride.|骑车前先给轮胎打气。|🚲
+purchase|购买|pur-chase|You can purchase tickets at the door.|你可以在门口买票。|🎟️
+pursue|追求；追赶|pur-sue|He wants to pursue a career in music.|他想从事音乐事业。|🎸
+qualify|有资格；获得资格|qual-i-fy|Our team qualified for the final!|我们队获得了决赛资格！|🏆
+quit|放弃；退出||Don't quit now, you're almost at the top!|现在别放弃，你快到顶了！|🧗
+rank|等级；排名||Our school ranks first in the city for reading.|我们学校的阅读水平在全市排名第一。|🥇
+rate|速度；评价||How would you rate this movie out of ten?|满分十分，你给这部电影打几分？|⭐
+react|反应||How did your mom react to the news?|你妈妈听到这个消息有什么反应？|😮
+rebuild|重建|re-build|The village worked together to rebuild the bridge.|全村齐心协力重建了那座桥。|🌉
+recover|恢复|re-cov-er|He recovered quickly from the flu.|他很快就从流感中恢复了。|💪
+refill|再装满|re-fill|Can I get a refill of lemonade?|能再给我续一杯柠檬水吗？|🍋
+refresh|使恢复精神；刷新|re-fresh|A cold drink will refresh you after the run.|跑步后喝杯冷饮会让你恢复精神。|🥤
+rehearse|排练|re-hearse|We rehearsed the song every day for a week.|我们连续一周每天排练这首歌。|🎶
+reign|统治时期||The king's reign lasted forty years.|国王的统治持续了四十年。|👑
+renew|续借；更新|re-new|I renewed my library books for two more weeks.|我把图书馆的书续借了两周。|📚
+repay|偿还|re-pay|I'll repay you tomorrow, I promise.|我明天还你，我保证。|💰
+resign|辞职|re-sign|The coach resigned after twenty years.|教练干了二十年后辞职了。|🧑‍🏫
+resist|抵抗；忍住|re-sist|I couldn't resist one more slice of cake.|我忍不住又吃了一块蛋糕。|🍰
+resolve|解决；下决心|re-solve|The friends resolved their argument with a hug.|朋友们用一个拥抱化解了争执。|🤗
+restore|恢复；修复|re-store|They restored the old painting to its bright colors.|他们把那幅旧画修复成原来鲜艳的颜色。|🖼️
+retreat|撤退|re-treat|The army retreated behind the castle walls.|军队撤退到城墙后面。|🏰
+reveal|揭示|re-veal|The magician revealed the card in his pocket.|魔术师从口袋里亮出了那张牌。|🃏
+revise|复习；修改|re-vise|I need to revise for my spelling test.|我需要为拼写测验复习。|📝
+rid|摆脱||We finally got rid of the ants in the kitchen.|我们终于把厨房里的蚂蚁清除掉了。|🐜
+ripple|涟漪|rip-ple|The stone made ripples on the still pond.|石头在平静的池塘上激起了涟漪。|💧
+roam|漫游||Wild horses roam across the hills.|野马在山丘间游荡。|🐎
+rotate|旋转；轮流|ro-tate|The Earth rotates once every day.|地球每天自转一圈。|🌍
+salute|敬礼|sa-lute|The soldiers saluted the flag.|士兵们向国旗敬礼。|🫡
+sample|样品；品尝|sam-ple|The shop gave us free samples of cheese.|商店给了我们免费的奶酪试吃。|🧀
+scan|扫描；细看||The cashier scanned each item.|收银员扫描了每一件商品。|🛒
+scramble|爬；争抢|scram-ble|We scrambled up the rocks to see the view.|我们爬上岩石去看风景。|🧗
+sculpt|雕刻||He sculpted a cat out of soap.|他用肥皂雕了一只猫。|🐱
+seize|抓住||The eagle seized a fish from the river.|老鹰从河里抓起了一条鱼。|🦅
+shut|关上||Shut the window, it's freezing!|把窗户关上，冻死了！|🪟
+soothe|安抚||Mom soothed the crying baby with a song.|妈妈唱歌安抚哭闹的宝宝。|🎶
+sow|播种||Farmers sow seeds in the spring.|农民在春天播种。|🌱
+split|分开；分享||Let's split the sandwich in half.|我们把三明治分成两半吧。|🥪
+sponsor|赞助|spon-sor|A local bakery sponsors our football team.|当地一家面包店赞助我们的足球队。|⚽
+stack|堆||Stack the plates neatly in the cupboard.|把盘子整齐地摞在橱柜里。|🍽️
+stoop|弯腰||Grandpa stooped to pick up the coin.|爷爷弯腰捡起了硬币。|🪙
+strain|拉伤；过滤||I strained my back lifting the box.|我搬箱子时把背拉伤了。|📦
+stray|走失的；流浪的||We gave the stray kitten some milk.|我们给那只流浪小猫喂了些牛奶。|🐈
+stroll|散步||We strolled along the beach after dinner.|晚饭后我们沿着海滩散步。|🏖️
+struggle|奋斗；挣扎|strug-gle|The little turtle struggled to reach the sea.|小海龟拼命地爬向大海。|🐢
+submit|提交|sub-mit|Submit your drawing before Friday.|在周五前交上你的画。|🖼️
+succeed|成功|suc-ceed|If at first you don't succeed, try again.|如果一开始没成功，就再试一次。|🌟
+supervise|监督|su-per-vise|A teacher supervises the kids at lunchtime.|午饭时有一位老师照看孩子们。|👀
+surrender|投降|sur-ren-der|The pirates surrendered and gave back the gold.|海盗们投降了，交还了金子。|🏳️
+sustain|维持|sus-tain|Plants need water to sustain life.|植物需要水来维持生命。|🌱
+thrive|茁壮成长||Sunflowers thrive in hot, sunny places.|向日葵在炎热、阳光充足的地方长得很好。|🌻
+trigger|触发；扳机|trig-ger|Dust triggers my sneezing.|灰尘会让我打喷嚏。|🤧
+triumph|胜利|tri-umph|The team returned home in triumph.|球队凯旋而归。|🏆
+undo|解开；撤销|un-do|Can you undo the top button for me?|你能帮我解开最上面的扣子吗？|🔘
+unfold|展开|un-fold|Unfold the map and find our street.|把地图展开，找到我们的街道。|🗺️
+update|更新|up-date|The game needs an update before we can play.|这个游戏需要更新才能玩。|🔄
+upgrade|升级|up-grade|We got a free upgrade to a bigger room.|我们免费升级到了一间更大的房间。|⬆️
+weave|编织||Spiders weave their webs at night.|蜘蛛在夜里织网。|🕸️
+widen|加宽|wid-en|They are widening the road near our school.|他们正在拓宽我们学校附近的马路。|🛣️
+withdraw|取款；撤回|with-draw|Dad needs to withdraw some money from the bank machine.|爸爸需要从取款机取些钱。|🏧
+worship|崇拜||The people in the story worshipped the sun.|故事里的人们崇拜太阳。|☀️
+yield|让路；产量||Cars must yield to people on the crosswalk.|车辆必须给人行横道上的行人让路。|🚸

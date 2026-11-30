@@ -1,0 +1,90 @@
+@ v12-wildlife|Animals & Plants 2|动物与植物 2|🦔
+wag|摇摆（尾巴）||The puppy wags its tail when I come home.|我回家时小狗会摇尾巴。|🐕
+growl|低吼||The bear growled at the hikers.|熊冲着徒步者低吼。|🐻
+purr|（猫）呼噜声||The cat purrs when I stroke her back.|我抚摸猫的背时它会发出呼噜声。|🐈
+squeak|吱吱叫||The mouse squeaked and ran under the fridge.|老鼠吱吱叫着跑到冰箱底下。|🐭
+peck|啄||The hen pecked at the corn on the ground.|母鸡啄着地上的玉米。|🐔
+lay|下（蛋）；放置||Our hens lay three eggs every morning.|我们的母鸡每天早上下三个蛋。|🥚
+slither|蜿蜒滑行|slith-er|The snake slithered across the warm rock.|蛇在温暖的岩石上蜿蜒爬过。|🐍
+flap|拍打（翅膀）||The baby bird flapped its wings but couldn't fly yet.|雏鸟扑扇着翅膀，但还不会飞。|🐣
+soar|翱翔||Eagles soar high above the mountains.|老鹰在群山之上高高翱翔。|🦅
+glide|滑翔||The paper plane glided across the classroom.|纸飞机滑翔着穿过教室。|✈️
+gallop|疾驰|gal-lop|The horses galloped across the field.|马儿在田野上飞奔。|🐎
+trot|小跑||The pony trotted along beside its mother.|小马在妈妈身边小跑着。|🐴
+graze|吃草；擦伤||Sheep grazed quietly on the hillside.|羊在山坡上安静地吃草。|🐑
+bury|埋葬；埋|bur-y|Dogs like to bury their bones in the garden.|狗喜欢把骨头埋在花园里。|🦴
+pounce|猛扑||The kitten pounced on the moving string.|小猫猛扑向移动的绳子。|🐱
+prowl|潜行觅食||A tiger prowled through the tall grass.|一只老虎在高高的草丛中潜行。|🐅
+hunt|狩猎；搜寻||Owls hunt for mice at night.|猫头鹰在夜间捕食老鼠。|🦉
+hibernate|冬眠|hi-ber-nate|Bears hibernate in caves all winter.|熊整个冬天都在洞穴里冬眠。|🐻
+groom|梳理毛发；新郎||Monkeys groom each other to stay clean.|猴子互相梳理毛发来保持干净。|🐒
+hoof|蹄||The horse has a stone stuck in its hoof.|马蹄里卡了一块石头。|🐴
+antler|鹿角|ant-ler|The reindeer has huge antlers.|驯鹿有一对巨大的鹿角。|🦌
+whisker|胡须|whis-ker|A cat uses its whiskers to feel its way in the dark.|猫在黑暗中用胡须探路。|🐱
+pouch|育儿袋；小袋||A baby kangaroo rides in its mother's pouch.|小袋鼠待在妈妈的育儿袋里。|🦘
+duckling|小鸭|duck-ling|Five ducklings followed their mother into the water.|五只小鸭跟着妈妈下了水。|🐥
+tadpole|蝌蚪|tad-pole|A tadpole slowly turns into a frog.|蝌蚪慢慢变成青蛙。|🐸
+owner|主人|own-er|The dog ran happily back to its owner.|狗开心地跑回主人身边。|🧑
+leash|狗绳||Keep your dog on a leash in the park.|在公园里要给狗拴上绳子。|🦮
+kennel|狗舍|ken-nel|Our dog stayed at a kennel while we were on holiday.|我们度假时，狗待在寄养狗舍里。|🏠
+tank|鱼缸；坦克；罐||We have three goldfish in our tank.|我们的鱼缸里有三条金鱼。|🐠
+zookeeper|动物园管理员|zoo-keep-er|The zookeeper feeds the penguins at noon.|动物园管理员中午喂企鹅。|🧑‍🌾
+oak|橡树||A big oak tree grows in the middle of the park.|公园中间长着一棵大橡树。|🌳
+pine|松树||The pine trees smell fresh after the rain.|雨后松树闻起来很清新。|🌲
+maple|枫树|ma-ple|Maple leaves turn red in autumn.|枫叶在秋天变红。|🍁
+willow|柳树|wil-low|The willow branches hang down into the pond.|柳枝垂到池塘里。|🌿
+cactus|仙人掌|cac-tus|A cactus can live without water for a long time.|仙人掌可以很长时间不喝水。|🌵
+fern|蕨类植物||Ferns grow well in the shady forest.|蕨类植物在阴凉的森林里长得很好。|🌿
+ivy|常春藤|i-vy|Ivy climbed all the way up the old wall.|常春藤一直爬到了老墙顶上。|🍃
+rose|玫瑰||Dad gave Mom a red rose on her birthday.|爸爸在妈妈生日时送了她一朵红玫瑰。|🌹
+tulip|郁金香|tu-lip|The tulips in the park are pink and yellow.|公园里的郁金香是粉色和黄色的。|🌷
+daisy|雏菊|dai-sy|She made a crown out of daisies.|她用雏菊编了一个花冠。|🌼
+lily|百合|lil-y|A frog sat on a lily pad in the pond.|一只青蛙坐在池塘里的睡莲叶上。|🪷
+sunflower|向日葵|sun-flow-er|Our sunflower grew taller than Dad!|我们的向日葵长得比爸爸还高！|🌻
+orchid|兰花|or-chid|Grandma grows purple orchids by the window.|奶奶在窗边种了紫色的兰花。|🌸
+dandelion|蒲公英|dan-de-li-on|Blow on a dandelion and make a wish.|吹一吹蒲公英，许个愿吧。|🌼
+clover|三叶草|clo-ver|Finding a four-leaf clover brings good luck.|找到四叶草会带来好运。|🍀
+poppy|罂粟花|pop-py|Red poppies grew along the side of the road.|路边长着红色的虞美人。|🌺
+lavender|薰衣草|lav-en-der|The lavender field smelled sweet and calm.|薰衣草田闻起来香甜又宁静。|💜
+jasmine|茉莉|jas-mine|We drank jasmine tea with our dumplings.|我们吃饺子时喝了茉莉花茶。|🍵
+hay|干草||The horses munched on fresh hay.|马儿嚼着新鲜的干草。|🌾
+straw|稻草；吸管||I drink my milkshake through a straw.|我用吸管喝奶昔。|🥤
+vineyard|葡萄园|vine-yard|The grapes in the vineyard are almost ripe.|葡萄园里的葡萄快熟了。|🍇
+animal|动物|an-i-mal|What is your favorite animal at the zoo?|你在动物园最喜欢什么动物？|🐾
+creature|生物|crea-ture|A strange creature crawled out of the lake.|一个奇怪的生物从湖里爬了出来。|👾
+mammal|哺乳动物|mam-mal|A whale is a mammal, not a fish.|鲸是哺乳动物，不是鱼。|🐋
+reptile|爬行动物|rep-tile|Snakes and lizards are reptiles.|蛇和蜥蜴是爬行动物。|🦎
+amphibian|两栖动物|am-phib-i-an|A frog is an amphibian; it lives on land and in water.|青蛙是两栖动物，能在陆地和水中生活。|🐸
+bug|小虫；故障||There's a bug crawling on your sleeve.|你袖子上有只小虫在爬。|🐛
+slug|鼻涕虫||A slug left a shiny trail on the path.|一只鼻涕虫在小路上留下一道亮晶晶的痕迹。|🐌
+hornet|大黄蜂|hor-net|Stay away from that hornet nest!|离那个马蜂窝远点！|🐝
+ladybird|瓢虫|la-dy-bird|A ladybird landed on my finger.|一只瓢虫落在我的手指上。|🐞
+scorpion|蝎子|scor-pi-on|A scorpion hid under a rock in the desert.|一只蝎子躲在沙漠的石头下。|🦂
+centipede|蜈蚣|cen-ti-pede|The centipede has so many legs!|蜈蚣的腿可真多！|🐛
+gecko|壁虎|geck-o|A tiny gecko ran up the wall.|一只小壁虎爬上了墙。|🦎
+cobra|眼镜蛇|co-bra|The cobra raised its head and hissed.|眼镜蛇抬起头嘶嘶作响。|🐍
+python|蟒蛇|py-thon|The python wrapped itself around a branch.|蟒蛇盘在一根树枝上。|🐍
+crocodile|鳄鱼|croc-o-dile|The crocodile floated like a log in the river.|鳄鱼像一根木头一样浮在河里。|🐊
+alligator|短吻鳄|al-li-ga-tor|An alligator was sunning itself on the bank.|一条短吻鳄在岸边晒太阳。|🐊
+tortoise|陆龟|tor-toise|The tortoise beat the hare in the race.|乌龟在比赛中赢了兔子。|🐢
+toad|蟾蜍||A fat toad sat under the garden steps.|一只胖蟾蜍蹲在花园台阶下。|🐸
+newt|蝾螈||We found a newt under a wet log.|我们在一根湿木头下发现了一只蝾螈。|🦎
+salamander|火蜥蜴|sal-a-man-der|The salamander has bright orange spots.|这只火蜥蜴有鲜艳的橙色斑点。|🦎
+rat|老鼠（大）||A rat ran along the subway tracks.|一只老鼠沿着地铁轨道跑过。|🐀
+gerbil|沙鼠|ger-bil|Our class gerbil runs on its wheel all night.|我们班的沙鼠整夜都在跑轮上跑。|🐹
+guinea|豚鼠（guinea pig）|guin-ea|My guinea pig squeaks when it hears the fridge open.|我的豚鼠一听到冰箱开门就吱吱叫。|🐹
+hare|野兔||The hare ran so fast that it took a nap.|野兔跑得太快，就睡了一觉。|🐇
+elk|麋鹿||A huge elk walked out of the forest.|一头巨大的麋鹿走出了森林。|🦌
+ram|公羊；撞||The ram has big curly horns.|公羊有一对大大的弯角。|🐏
+bull|公牛||The bull stamped its hoof in the field.|公牛在田里跺着蹄子。|🐂
+puma|美洲狮|pu-ma|A puma can jump very high.|美洲狮能跳得很高。|🐆
+lynx|猞猁||The lynx has tufts of fur on its ears.|猞猁的耳朵上有簇毛。|🐈
+ape|猿||An ape is bigger than a monkey and has no tail.|猿比猴子大，而且没有尾巴。|🦍
+chimpanzee|黑猩猩|chim-pan-zee|The chimpanzee used a stick to get ants.|黑猩猩用一根树枝来抓蚂蚁。|🐒
+baboon|狒狒|ba-boon|A baboon grabbed a banana from a tourist.|一只狒狒从游客手里抢走了一根香蕉。|🐒
+skunk|臭鼬||Stay away from the skunk, or you'll smell terrible!|离臭鼬远点，不然你会臭死的！|🦨
+falcon|猎鹰|fal-con|A falcon can dive faster than a car.|猎鹰俯冲的速度比汽车还快。|🦅
+vulture|秃鹫|vul-ture|Vultures circled over the dry desert.|秃鹫在干旱的沙漠上空盘旋。|🦅
+raven|渡鸦|ra-ven|A black raven sat on the castle wall.|一只黑色的渡鸦停在城墙上。|🐦‍⬛
+magpie|喜鹊|mag-pie|The magpie collected shiny things for its nest.|喜鹊为它的窝收集亮晶晶的东西。|🐦
+hen|母鸡||The hen sat on her eggs to keep them warm.|母鸡趴在蛋上给它们保暖。|🐔

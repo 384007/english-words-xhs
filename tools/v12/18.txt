@@ -1,0 +1,85 @@
+@ v12-style|Looks, Weather & Arts|外貌、天气与艺术|👗
+outfit|全套服装|out-fit|She wore a pirate outfit to the party.|她穿了一套海盗服去参加派对。|🏴‍☠️
+garment|衣服|gar-ment|Hang each garment carefully in the closet.|把每件衣服都小心地挂在衣柜里。|👚
+blouse|女式衬衫||Mom spilled coffee on her white blouse.|妈妈把咖啡洒在了她的白衬衫上。|👚
+jumper|套头毛衣（英）|jump-er|Grandma knitted me a woolly jumper.|奶奶给我织了一件羊毛套衫。|🧶
+cardigan|开襟毛衣|car-di-gan|Wear your cardigan; it's chilly in the evening.|穿上你的开衫，晚上有点冷。|🧥
+waistcoat|马甲|waist-coat|The rabbit in the story wears a red waistcoat.|故事里的兔子穿着一件红马甲。|🐇
+bowtie|领结|bow-tie|Dad wore a bowtie to the wedding.|爸爸戴着领结去参加婚礼。|🎀
+buckle|带扣；扣上|buck-le|Buckle your seatbelt before we drive off.|开车前系好安全带。|🔒
+trousers|裤子（英）|trou-sers|I tore my trousers climbing the fence.|我爬篱笆时把裤子扯破了。|👖
+leggings|紧身裤|leg-gings|She wears striped leggings for dance class.|她穿条纹紧身裤去上舞蹈课。|🩰
+stockings|长筒袜|stock-ings|We hung our stockings by the fireplace.|我们把长筒袜挂在壁炉旁。|🧦
+underwear|内衣|un-der-wear|Pack enough clean underwear for the trip.|为旅行带够干净的内衣。|🩲
+nightgown|睡袍|night-gown|Grandma wears a long flowered nightgown.|奶奶穿着一件长长的碎花睡袍。|🌙
+bathrobe|浴袍|bath-robe|He came downstairs in his fluffy bathrobe.|他穿着毛茸茸的浴袍下楼来。|🛁
+swimsuit|泳衣|swim-suit|Don't forget your swimsuit and towel.|别忘了带泳衣和毛巾。|👙
+bikini|比基尼|bi-ki-ni|She bought a yellow bikini for the beach.|她买了一件去海滩穿的黄色比基尼。|👙
+trainer|运动鞋（英）；教练|train-er|The dog trainer taught Max to sit.|训犬师教会了马克斯坐下。|🐕
+beanie|无檐小便帽|bea-nie|He pulled his beanie down over his ears.|他把毛线帽拉下来盖住耳朵。|🧢
+jewelry|珠宝首饰|jew-el-ry|She keeps her jewelry in a little wooden box.|她把首饰放在一个小木盒里。|💍
+brooch|胸针||Grandma pinned a silver brooch to her coat.|奶奶在外套上别了一枚银胸针。|📌
+wig|假发||The clown wore a bright orange wig.|小丑戴着一顶鲜橙色的假发。|🤡
+ponytail|马尾辫|po-ny-tail|She tied her hair in a ponytail for gym.|她上体育课时把头发扎成马尾。|👧
+pigtail|小辫子|pig-tail|My little sister has two pigtails with bows.|我妹妹扎着两条系着蝴蝶结的小辫。|🎀
+braid|辫子；编辫||Mom can braid my hair in two minutes.|妈妈两分钟就能给我编好辫子。|💇‍♀️
+fringe|刘海；边缘||My fringe is getting too long; it's in my eyes.|我的刘海太长了，都挡住眼睛了。|💇
+curl|卷发；卷曲||The baby has one little curl on top of her head.|宝宝头顶上有一绺小卷发。|👶
+beard|胡须||Santa has a long white beard.|圣诞老人有长长的白胡子。|🎅
+mustache|小胡子|mus-tache|He drew a mustache on his face with a marker.|他用马克笔在脸上画了一撇小胡子。|🥸
+freckle|雀斑|freck-le|She has freckles all over her nose.|她鼻子上满是雀斑。|😊
+dimple|酒窝|dim-ple|He has a dimple when he smiles.|他笑起来有个酒窝。|😊
+wrinkle|皱纹；褶皱|wrin-kle|Grandpa says each wrinkle is a happy memory.|爷爷说每一道皱纹都是一段快乐的回忆。|👴
+tattoo|文身|tat-too|The sailor had an anchor tattoo on his arm.|那个水手胳膊上有个船锚文身。|⚓
+makeup|化妆品|make-up|The actors put on makeup before the show.|演员们在演出前化妆。|💄
+lipstick|口红|lip-stick|My sister drew a heart with Mom's lipstick.|我妹妹用妈妈的口红画了一颗心。|💄
+perfume|香水|per-fume|The shop smelled of flowers and perfume.|店里飘着花香和香水味。|🌸
+foggy|有雾的|fog-gy|It was so foggy that we couldn't see the bridge.|雾太大了，我们连桥都看不见。|🌫️
+misty|薄雾笼罩的|mist-y|The hills looked magical on the misty morning.|在薄雾笼罩的早晨，群山看起来如梦如幻。|🌁
+icy|结冰的；冰冷的|i-cy|Walk slowly; the path is icy.|慢点走，路上结冰了。|🧊
+chilly|寒冷的|chil-ly|It's a bit chilly, so bring a jacket.|有点冷，带件夹克吧。|🍃
+frosty|霜冻的|frost-y|The car windows were frosty this morning.|今天早上车窗上结了霜。|❄️
+humid|潮湿的|hu-mid|It's so humid that my hair is frizzy.|天气太潮湿了，我的头发都毛躁了。|💧
+muggy|闷热的|mug-gy|It's a hot and muggy summer afternoon.|这是一个闷热潮湿的夏日午后。|🥵
+forecast|天气预报；预测|fore-cast|The forecast says it will snow tomorrow.|天气预报说明天会下雪。|📺
+earmuffs|耳罩|ear-muffs|My pink earmuffs keep my ears warm.|我的粉色耳罩让耳朵很暖和。|🎧
+snowball|雪球|snow-ball|We had a snowball fight in the park.|我们在公园里打雪仗。|⛄
+sleigh|雪橇（马拉）||Santa's sleigh is pulled by reindeer.|圣诞老人的雪橇由驯鹿拉着。|🛷
+heatwave|热浪|heat-wave|During the heatwave, we stayed inside with the fan on.|热浪期间，我们开着风扇待在屋里。|🥵
+drought|干旱||The drought dried up all the ponds.|干旱让所有池塘都干涸了。|🏜️
+flood|洪水；淹没||The river flooded the fields after the storm.|暴风雨过后，河水淹没了田野。|🌊
+hurricane|飓风|hur-ri-cane|The hurricane blew down many trees.|飓风刮倒了许多树。|🌀
+tornado|龙卷风|tor-na-do|A tornado spins like a giant funnel.|龙卷风像一个巨大的漏斗一样旋转。|🌪️
+typhoon|台风|ty-phoon|Schools were closed because of the typhoon.|因为台风，学校停课了。|🌀
+blizzard|暴风雪|bliz-zard|We couldn't go outside during the blizzard.|暴风雪期间我们不能出门。|🌨️
+thunderstorm|雷雨|thun-der-storm|The dog hid under the bed during the thunderstorm.|雷雨时狗躲到了床底下。|⛈️
+sunburn|晒伤|sun-burn|I got a sunburn because I forgot my hat.|我忘了戴帽子，结果被晒伤了。|🥵
+sunscreen|防晒霜|sun-screen|Put on sunscreen before you go to the beach.|去海滩前抹上防晒霜。|🧴
+concert|音乐会|con-cert|We went to an outdoor concert in the park.|我们去公园听了一场露天音乐会。|🎶
+stage|舞台；阶段||I was nervous when I walked onto the stage.|走上舞台时我很紧张。|🎭
+applause|掌声|ap-plause|The singer bowed as the applause grew louder.|掌声越来越响，歌手鞠躬致谢。|👏
+rhythm|节奏|rhy-thm|Clap your hands to the rhythm of the song.|跟着歌曲的节奏拍手。|🥁
+melody|旋律|mel-o-dy|I can't stop humming that melody.|我忍不住一直哼那段旋律。|🎼
+lyrics|歌词|lyr-ics|Do you know all the lyrics to this song?|你知道这首歌的全部歌词吗？|🎤
+chorus|副歌；合唱|cho-rus|Everyone joined in when the chorus started.|副歌一开始，大家都跟着唱起来。|🎶
+jazz|爵士乐||Grandpa plays jazz on his old trumpet.|爷爷用他的旧小号吹奏爵士乐。|🎷
+paintbrush|画笔|paint-brush|Wash your paintbrush before you change colors.|换颜色之前先洗画笔。|🖌️
+sketch|素描；草图||She made a quick sketch of the cat.|她很快画了一张猫的素描。|✏️
+portrait|肖像|por-trait|The artist painted a portrait of the queen.|画家给女王画了一幅肖像。|🖼️
+sculpture|雕塑|sculp-ture|There's a giant sculpture of a whale in the park.|公园里有一座巨大的鲸鱼雕塑。|🗿
+gallery|美术馆|gal-ler-y|Our drawings are hanging in the school gallery.|我们的画挂在学校的展廊里。|🖼️
+craft|手工艺||We made paper lanterns in craft class.|我们在手工课上做了纸灯笼。|🏮
+origami|折纸|or-i-ga-mi|I folded an origami crane from red paper.|我用红纸折了一只纸鹤。|🦢
+collage|拼贴画|col-lage|We made a collage from old magazines.|我们用旧杂志做了一幅拼贴画。|🖼️
+stencil|模板（喷涂用）|sten-cil|Use a stencil to paint neat stars on the wall.|用模板在墙上画整齐的星星。|⭐
+officer|官员；警官|of-fi-cer|The officer helped us find our lost dog.|警官帮我们找到了走失的狗。|👮
+detective|侦探|de-tec-tive|The detective found the missing necklace in the garden.|侦探在花园里找到了丢失的项链。|🕵️
+spy|间谍；暗中监视||The spy hid behind a newspaper.|间谍躲在一张报纸后面。|🕶️
+mailman|邮递员|mail-man|The mailman brought a big box for me.|邮递员给我送来一个大箱子。|📦
+waitress|女服务员|wait-ress|The waitress brought us extra napkins.|女服务员给我们多拿了些餐巾纸。|🍽️
+actress|女演员|ac-tress|The actress waved at her fans.|女演员向她的粉丝挥手。|🎬
+juggler|杂耍艺人|jug-gler|The juggler kept five balls in the air.|杂耍艺人让五个球一直在空中飞。|🤹
+acrobat|杂技演员|ac-ro-bat|The acrobat flipped through the air.|杂技演员在空中翻转。|🤸
+ringmaster|马戏团领班|ring-mas-ter|The ringmaster wore a tall black hat.|马戏团领班戴着一顶高高的黑帽子。|🎩
+lifeguard|救生员|life-guard|The lifeguard blew her whistle at the boys.|救生员冲着男孩们吹了哨子。|🛟
+umpire|裁判（网球等）|um-pire|The umpire said the ball was out.|裁判判定球出界了。|🎾

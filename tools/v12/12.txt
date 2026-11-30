@@ -1,0 +1,53 @@
+@ v12-health|Body & Health 2|身体与健康 2|🩺
+fever|发烧|fe-ver|She has a fever, so she's staying in bed.|她发烧了，所以在床上休息。|🤒
+flu|流感||Half of my class is off school with the flu.|我们班一半同学因为流感没来上学。|🤧
+headache|头痛|head-ache|The loud music gave me a headache.|吵闹的音乐让我头疼。|🤕
+toothache|牙痛|tooth-ache|Too much candy gave him a toothache.|吃了太多糖，他牙疼了。|🦷
+stomachache|胃痛|stom-ach-ache|I ate too fast and got a stomachache.|我吃得太快，肚子疼了。|😣
+sore|疼痛的||My legs are sore after the long walk.|走了很远的路后我的腿很酸。|🦵
+bruise|瘀伤||I got a big bruise when I fell off my bike.|我从自行车上摔下来，摔出一大块瘀青。|💜
+scrape|擦伤；刮||She scraped her knee on the sidewalk.|她在人行道上擦伤了膝盖。|🩹
+bandage|绷带|band-age|The nurse wrapped a bandage around my arm.|护士在我胳膊上缠了绷带。|🩹
+plaster|创可贴；石膏|plas-ter|Put a plaster on that cut.|在伤口上贴一张创可贴。|🩹
+medicine|药|med-i-cine|Take this medicine twice a day.|这药一天吃两次。|💊
+pill|药片||The pill is small, so it's easy to swallow.|这药片很小，很容易吞下去。|💊
+vitamin|维生素|vi-ta-min|Oranges are full of vitamin C.|橙子富含维生素C。|🍊
+clinic|诊所|clin-ic|We went to the clinic to get my eyes checked.|我们去诊所检查我的眼睛。|🏥
+checkup|体检|check-up|I have a checkup with the dentist next week.|我下周要去看牙医做检查。|🩺
+thermometer|体温计|ther-mom-e-ter|Mom put the thermometer under my tongue.|妈妈把体温计放在我舌头下面。|🌡️
+injection|注射|in-jec-tion|The injection only hurt for a second.|打针只疼了一秒钟。|💉
+shot|注射；投篮；镜头||I got a flu shot at the clinic.|我在诊所打了流感疫苗。|💉
+unhealthy|不健康的|un-health-y|Eating chips every day is unhealthy.|每天吃薯片不健康。|🍟
+heal|治愈；愈合||The cut on my finger healed in a few days.|我手指上的伤口几天就愈合了。|🩹
+pain|疼痛||Tell the doctor where you feel the pain.|告诉医生你哪里疼。|😖
+ache|疼痛||My back aches from carrying the heavy bag.|背着重包让我的背很疼。|😣
+itchy|发痒的|itch-y|Mosquito bites are really itchy.|蚊子包真的很痒。|🦟
+rash|皮疹||The new soap gave me a red rash.|新肥皂让我起了红疹子。|🔴
+allergy|过敏|al-ler-gy|My brother has an allergy to peanuts.|我弟弟对花生过敏。|🥜
+germ|细菌||Wash your hands to get rid of germs.|洗手可以去除细菌。|🦠
+virus|病毒|vi-rus|A cold is caused by a virus.|感冒是由病毒引起的。|🦠
+sweat|汗；出汗||I was covered in sweat after the race.|跑完比赛我满身是汗。|💦
+heartbeat|心跳|heart-beat|The doctor let me listen to my own heartbeat.|医生让我听自己的心跳。|💓
+pulse|脉搏||Put two fingers on your wrist to feel your pulse.|把两根手指放在手腕上感受脉搏。|💗
+navel|肚脐|na-vel|The baby giggled when I poked her navel.|我戳宝宝的肚脐时她咯咯笑了。|👶
+sight|视力；景象||The rainbow over the lake was a beautiful sight.|湖上的彩虹是一道美丽的景象。|🌈
+silence|寂静|si-lence|There was total silence before the winner was announced.|宣布获胜者之前全场一片寂静。|🤫
+echo|回声|ech-o|We shouted hello and heard an echo.|我们大喊“你好”，听到了回声。|🔊
+spit|吐（口水）||Spit out the toothpaste and rinse your mouth.|把牙膏吐出来，漱漱口。|🪥
+saliva|唾液|sa-li-va|Saliva helps us chew and swallow food.|唾液帮助我们咀嚼和吞咽食物。|👅
+snot|鼻涕||Use a tissue, there's snot on your lip!|用纸巾擦擦，你嘴唇上有鼻涕！|🤧
+pimple|青春痘|pim-ple|My teenage brother got a pimple on his nose.|我十几岁的哥哥鼻子上长了个痘。|😖
+scar|伤疤||He has a small scar on his chin from falling.|他下巴上有一道摔倒留下的小疤。|🩹
+wound|伤口||The nurse cleaned the wound carefully.|护士小心地清洗了伤口。|🩹
+blister|水泡|blis-ter|My new boots gave me a blister on my heel.|新靴子把我的脚后跟磨出了水泡。|🥾
+lump|肿块；块||There is a lump on my head where the ball hit me.|球砸到我头的地方鼓起了一个包。|🤕
+sprain|扭伤||She sprained her wrist playing volleyball.|她打排球时扭伤了手腕。|🏐
+fracture|骨折|frac-ture|The X-ray showed a small fracture in his arm.|X光片显示他胳膊有轻微骨折。|🦴
+limb|肢；大树枝||Octopuses can grow back a lost limb.|章鱼能重新长出失去的腕足。|🐙
+liver|肝脏|liv-er|The liver helps clean your blood.|肝脏帮助清洁血液。|🫀
+kidney|肾脏|kid-ney|We each have two kidneys.|我们每个人都有两个肾。|🫘
+gut|肠道；直觉||My gut tells me this is the right path.|我的直觉告诉我这是对的路。|🧭
+joint|关节||Grandpa says his joints hurt when it rains.|爷爷说下雨时他的关节疼。|🦴
+vein|静脉||You can see blue veins on the back of your hand.|你能看到手背上蓝色的静脉。|🩸
+nerve|神经；勇气||It takes nerve to jump off the high diving board.|从高跳台上跳下去需要勇气。|😬
+tears|眼泪||Tears rolled down her cheeks when the movie ended.|电影结束时，泪水从她脸颊滑落。|😢

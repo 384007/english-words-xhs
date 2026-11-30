@@ -5,7 +5,7 @@ pending, so a later session can append data files **without touching the engine*
 The engine is designed to load whatever data files exist and register them on the
 shared global registries (`WORLDS`, `PHRASES`, `DIALOGUES`).
 
-Last updated by the FEAT-004 vocabulary-expansion session.
+Last updated by the V1.2.0 vocabulary-expansion session.
 
 ## Data contract (do not change)
 
@@ -112,10 +112,62 @@ asserted programmatically. The curated set targets the highest-frequency bands;
 closing the remaining gap to a measured top-3,000 requires vendoring a frequency list
 in a future session (see PENDING).
 
+## DONE — V1.2.0 Cartoon Talk expansion
+
+35 new worlds in group `cartoon` (Level Route section "动画口语 Cartoon Talk"), loaded right after
+the spoken core in `index.html`. Source entries live in `tools/v12/*.txt` (one hand-written line per
+word: `word|meaning|syllables|sentence|sentence_zh|emoji`) and are emitted by
+`node tools/build_v12.js`. The builder refuses to write anything if a word already exists in the
+library (case-insensitive), repeats inside the batch, is a regular -s/-ed/-ing form of a shipped
+word (or the base of a shipped -s/-ing form), if a sentence does not use its word, copies another
+sentence, or matches another sentence once the headword is removed (template detector).
+`tools/check_candidates.js` screens candidate word lists before entries are written.
+
+| File | World | Words |
+|------|-------|-------|
+| data-v12-01.js | Cartoon Exclamations / 动画感叹词 | 100 |
+| data-v12-02.js | Talking & Thinking / 说话与思考 | 84 |
+| data-v12-03.js | Everyday Actions 2 / 日常动作 2 | 96 |
+| data-v12-04.js | Cartoon Moves / 动画里的动作 | 85 |
+| data-v12-05.js | Home Life 2 / 居家生活 2 | 111 |
+| data-v12-06.js | Feelings & Character 2 / 情绪与性格 2 | 109 |
+| data-v12-07.js | Adventure & Pirates / 冒险与海盗 | 58 |
+| data-v12-08.js | Magic, Heroes & Monsters / 魔法、英雄与怪物 | 91 |
+| data-v12-09.js | Space & Science / 太空与科学 | 52 |
+| data-v12-10.js | Outdoors & Places / 户外与地理 | 67 |
+| data-v12-11.js | Animals & Plants 2 / 动物与植物 2 | 89 |
+| data-v12-12.js | Body & Health 2 / 身体与健康 2 | 52 |
+| data-v12-13.js | Cooking & Treats / 烹饪与美食 | 80 |
+| data-v12-14.js | School & Learning 2 / 学校与学习 2 | 74 |
+| data-v12-15.js | Toys, Games & Sports 2 / 玩具、游戏与运动 2 | 54 |
+| data-v12-16.js | Town & Travel 2 / 城镇与出行 2 | 90 |
+| data-v12-17.js | Money, Media & Gadgets / 金钱、媒体与电子产品 | 68 |
+| data-v12-18.js | Looks, Weather & Arts / 外貌、天气与艺术 | 84 |
+| data-v12-19.js | How, When & Where / 怎样、何时与何地 | 132 |
+| data-v12-20.js | Yesterday Words (Past Forms) / 过去式与过去分词 | 108 |
+| data-v12-21.js | Doing Words A / 常用动词 A | 103 |
+| data-v12-22.js | Doing Words B / 常用动词 B | 103 |
+| data-v12-23.js | Doing Words C / 常用动词 C | 72 |
+| data-v12-24.js | Describing Words A / 形容词 A | 68 |
+| data-v12-25.js | Describing Words B / 形容词 B | 91 |
+| data-v12-26.js | People Around Us / 身边的人 | 74 |
+| data-v12-27.js | Stuff & Materials / 物品与材料 | 67 |
+| data-v12-28.js | Feelings & Ideas / 情感与想法 | 60 |
+| data-v12-29.js | Big Ideas / 常用抽象名词 | 148 |
+| data-v12-30.js | Storybook Verbs A / 故事动词 A | 97 |
+| data-v12-31.js | Storybook Verbs B / 故事动词 B | 98 |
+| data-v12-32.js | Storybook Verbs C / 故事动词 C | 68 |
+| data-v12-33.js | Things Around Us A / 身边的事物 A | 88 |
+| data-v12-34.js | Things Around Us B / 身边的事物 B | 99 |
+| data-v12-35.js | Things Around Us C / 身边的事物 C | 108 |
+
+**V1.2.0 totals: 79 worlds, 6635 word entries, 6321 unique words** (+35 worlds, +3028 entries,
++3028 unique). `node tests/selftest.js` → 39/39; `node tools/report_v12.js` → all checks pass.
+
 ## PENDING (not yet shipped — append in a later session)
 
-The user's aspirational target is 8,000–10,000 unique words. This session reached
-**3293 unique**. Remaining work, all appendable as new `data-*.js` files WITHOUT
+The user's aspirational target is 8,000–10,000 unique words. V1.2.0 reached
+**6321 unique** (FEAT-004 had 3293). Remaining work, all appendable as new `data-*.js` files WITHOUT
 engine changes (the engine loads whatever data files exist and groups by `world.group`):
 
 ### 1. Measured top-3,000 spoken coverage (HIGH priority)

@@ -1,0 +1,92 @@
+@ v12-magic|Magic, Heroes & Monsters|魔法、英雄与怪物|🧙
+dungeon|地牢|dun-geon|The prince was locked in a cold, dark dungeon.|王子被关在一个又冷又黑的地牢里。|🏰
+knight|骑士||The knight rode his white horse to the castle.|骑士骑着白马去城堡。|🛡️
+wizard|巫师|wiz-ard|The wizard turned the frog into a teapot.|巫师把青蛙变成了一个茶壶。|🧙‍♂️
+witch|女巫||The witch flew over the moon on her broom.|女巫骑着扫帚从月亮前飞过。|🧙‍♀️
+magical|有魔力的|mag-i-cal|The fairy gave her a magical pair of shoes.|仙女给了她一双有魔力的鞋子。|✨
+wand|魔杖||She waved her wand, and the flowers began to dance.|她挥动魔杖，花儿开始跳舞。|🪄
+potion|药水；魔药|po-tion|One sip of the potion made him invisible.|喝一口魔药他就隐身了。|🧪
+cauldron|大锅|caul-dron|Green bubbles rose from the witch's cauldron.|女巫的大锅里冒出绿色的泡泡。|🫕
+broomstick|扫帚柄（女巫坐骑）|broom-stick|She jumped on her broomstick and zoomed away.|她跳上扫帚嗖地飞走了。|🧹
+elf|精灵||The little elf made toys in Santa's workshop.|小精灵在圣诞老人的工坊里做玩具。|🧝
+goblin|小妖精|gob-lin|A goblin was hiding under the bridge.|一个小妖精躲在桥下。|👺
+troll|巨怪||The troll asked for a toll to cross the bridge.|巨怪要收过桥费。|🧌
+ogre|食人魔|o-gre|The friendly ogre lived alone in a swamp.|那个友善的食人魔独自住在沼泽里。|👹
+unicorn|独角兽|u-ni-corn|The unicorn's horn sparkled in the moonlight.|独角兽的角在月光下闪闪发光。|🦄
+genie|精灵（神灯）|ge-nie|The genie said, "You have three wishes."|神灯精灵说：“你有三个愿望。”|🧞
+curse|诅咒||A curse turned the whole village to stone.|一个诅咒把整个村庄都变成了石头。|🌑
+enchanted|被施了魔法的|en-chant-ed|They got lost in the enchanted forest.|他们在魔法森林里迷了路。|🌲
+charm|魅力；护身符||She wore a lucky charm around her neck.|她脖子上戴着一个幸运护身符。|🍀
+kingdom|王国|king-dom|The kingdom was ruled by a kind old king.|这个王国由一位善良的老国王统治。|👑
+throne|王座||The queen sat on a golden throne.|女王坐在金色的宝座上。|🪑
+royal|王室的|roy-al|We saw the royal carriage in the parade.|我们在游行中看到了王室的马车。|👑
+servant|仆人|ser-vant|The servant brought tea to the princess.|仆人给公主端来了茶。|🫖
+maid|女仆||The maid opened the curtains every morning.|女仆每天早上拉开窗帘。|🧹
+peasant|农民（旧时）|peas-ant|The peasant found a golden egg under his hen.|那个农民在母鸡下面发现了一只金蛋。|🥚
+beast|野兽||Beauty was not afraid of the beast.|美女并不害怕野兽。|🐺
+gown|长礼服||Cinderella wore a sparkling blue gown to the ball.|灰姑娘穿着闪亮的蓝色礼服去参加舞会。|👗
+carriage|马车|car-riage|The pumpkin turned into a golden carriage.|南瓜变成了一辆金色的马车。|🎃
+cottage|小屋|cot-tage|Seven dwarfs lived in a tiny cottage.|七个小矮人住在一间小屋里。|🏡
+gingerbread|姜饼|gin-ger-bread|The house was made of gingerbread and candy.|那座房子是用姜饼和糖果做的。|🍪
+beanstalk|豆茎|bean-stalk|Jack climbed the beanstalk up into the clouds.|杰克顺着豆茎爬到了云端。|🌱
+poison|毒药；毒害|poi-son|The wicked queen put poison in the apple.|恶毒的王后在苹果里下了毒。|🍎
+tale|故事；传说||Grandma told us a tale about a talking fox.|奶奶给我们讲了一个会说话的狐狸的故事。|📖
+noble|高贵的；贵族|no-ble|The noble knight helped the poor old woman.|高尚的骑士帮助了那位贫穷的老妇人。|🛡️
+wicked|邪恶的|wick-ed|The wicked witch wanted the magic shoes.|邪恶的女巫想要那双魔法鞋。|🧙‍♀️
+evil|邪恶的||The evil wizard wanted to rule the world.|那个邪恶的巫师想统治世界。|😈
+cruel|残忍的|cru-el|It's cruel to pull a cat's tail.|拉猫尾巴是很残忍的。|😿
+spellbook|咒语书|spell-book|The young witch couldn't find the right page in her spellbook.|小女巫在咒语书里找不到正确的那一页。|📕
+crystal|水晶|crys-tal|The fortune teller stared into her crystal ball.|算命师凝视着她的水晶球。|🔮
+sorcerer|男巫；术士|sor-cer-er|The sorcerer lived in a tower at the edge of the sea.|那位术士住在海边的一座塔里。|🧙
+superhero|超级英雄|su-per-he-ro|My favorite superhero can stretch like rubber.|我最喜欢的超级英雄能像橡皮一样伸长。|🦸
+cape|披风；海角||The hero's red cape flapped in the wind.|英雄的红披风在风中飘动。|🦸‍♂️
+power|力量；能力；电力|pow-er|Her special power is talking to animals.|她的特殊能力是和动物说话。|⚡
+superpower|超能力|su-per-pow-er|If you could have one superpower, what would it be?|如果你能拥有一种超能力，你想要什么？|🦸
+strength|力气；力量||It took all my strength to open the jar.|我用尽全身力气才打开罐子。|💪
+laser|激光|la-ser|The robot shot a laser from its eyes.|机器人从眼睛里射出激光。|🔴
+beam|光束；横梁||A beam of light came through the crack in the door.|一束光从门缝里照了进来。|🔦
+shield|盾牌；保护||The knight held up his shield to block the arrows.|骑士举起盾牌挡箭。|🛡️
+armor|盔甲|ar-mor|The knight's armor was heavy and shiny.|骑士的盔甲又重又亮。|🛡️
+gadget|小装置|gadg-et|The spy has a gadget that can see through walls.|那个间谍有个能透视墙壁的小装置。|⌚
+android|机器人；人形机器人|an-droid|The android looked just like a real person.|那个机器人看起来和真人一模一样。|🤖
+machine|机器|ma-chine|This machine makes ice cream in two minutes.|这台机器两分钟就能做出冰淇淋。|⚙️
+lever|杠杆；控制杆|le-ver|Pull the lever to open the secret door.|拉动控制杆打开密门。|🕹️
+siren|警报器||We heard the siren of a fire engine.|我们听到了消防车的警笛声。|🚨
+emergency|紧急情况|e-mer-gen-cy|In an emergency, call for help right away.|遇到紧急情况，要马上求助。|🆘
+base|基地；底部||The heroes met at their secret base under the mountain.|英雄们在山下的秘密基地集合。|🏔️
+headquarters|总部|head-quar-ters|The spies got their orders from headquarters.|间谍们从总部接到命令。|🏢
+identity|身份|i-den-ti-ty|Nobody knows the hero's real identity.|没有人知道这位英雄的真实身份。|🎭
+defeat|打败；失败|de-feat|The team didn't give up even after their defeat.|即使输了，球队也没有放弃。|🏳️
+victory|胜利|vic-to-ry|The town cheered for the hero's victory.|全镇为英雄的胜利欢呼。|🏆
+spaceship|宇宙飞船|space-ship|The aliens landed their spaceship in our garden.|外星人把宇宙飞船降落在我们的花园里。|🛸
+blast|爆炸；猛吹||A blast of cold air came through the window.|一股冷风从窗户吹了进来。|💨
+zap|击中；突然打||The robot zapped the monster with a ray.|机器人用射线击中了怪物。|⚡
+blaster|射线枪|blast-er|The space ranger pulled out his toy blaster.|太空骑警掏出了他的玩具射线枪。|🔫
+jetpack|喷气背包|jet-pack|With a jetpack, he flew over the city.|他背着喷气背包飞越了城市。|🚀
+level|关卡；水平|lev-el|I finally beat the last level of the game.|我终于通过了游戏的最后一关。|🎮
+spooky|恐怖的；令人毛骨悚然的|spook-y|The old house looks spooky at night.|那座老房子晚上看起来阴森森的。|🏚️
+creepy|令人毛骨悚然的|creep-y|There's a creepy doll in the attic.|阁楼里有一个吓人的娃娃。|🪆
+haunted|闹鬼的|haunt-ed|They say the lighthouse is haunted.|据说那座灯塔闹鬼。|👻
+vampire|吸血鬼|vam-pire|He dressed up as a vampire with plastic teeth.|他戴着塑料牙装扮成吸血鬼。|🧛
+zombie|僵尸|zom-bie|The zombie in the game walks very slowly.|游戏里的僵尸走得很慢。|🧟
+mummy|木乃伊|mum-my|The mummy was wrapped in old cloth.|那具木乃伊裹着旧布条。|🧟‍♂️
+skeleton|骨骼；骷髅|skel-e-ton|The museum has a dinosaur skeleton.|博物馆里有一具恐龙骨架。|💀
+skull|头骨||The pirate flag has a skull on it.|海盗旗上有一个骷髅头。|☠️
+cobweb|蜘蛛网|cob-web|The attic was full of dust and cobwebs.|阁楼里满是灰尘和蜘蛛网。|🕸️
+trick|把戏；诡计||The magician showed us a card trick.|魔术师给我们表演了一个纸牌魔术。|🎩
+treat|款待；零食||The kids shouted "Trick or treat!" at every door.|孩子们在每家门口喊“不给糖就捣蛋！”|🍬
+werewolf|狼人|were-wolf|The werewolf howls when the moon is full.|满月时狼人就会嚎叫。|🐺
+howl|嚎叫||Wolves howl to talk to each other.|狼通过嚎叫互相交流。|🐺
+darkness|黑暗|dark-ness|The cat's eyes glowed in the darkness.|猫的眼睛在黑暗中发光。|🌑
+nightmare|噩梦|night-mare|I had a nightmare about a giant spider.|我做了一个关于巨型蜘蛛的噩梦。|😱
+shiver|发抖|shiv-er|We shivered as we waited for the bus in the snow.|我们在雪中等公交车，冻得直发抖。|🥶
+tremble|颤抖|trem-ble|My hands trembled before I went on stage.|上台前我的手在发抖。|😰
+creak|嘎吱作响||The stairs creak when you walk on them at night.|晚上走楼梯时，楼梯会嘎吱作响。|🪜
+graveyard|墓地|grave-yard|The story was about a ghost in an old graveyard.|那个故事讲的是一个老墓地里的鬼魂。|🪦
+grave|坟墓；严肃的||The dog buried its bone in a little grave.|狗把骨头埋在一个小坑里。|🦴
+coffin|棺材|cof-fin|The vampire climbed out of his coffin at sunset.|吸血鬼在日落时爬出了棺材。|⚰️
+fangs|尖牙||The snake showed its fangs and hissed.|蛇露出毒牙嘶嘶作响。|🐍
+slime|黏液||We made green slime in science class.|我们在科学课上做了绿色的史莱姆。|🟢
+goo|黏糊糊的东西||There's purple goo all over my hands.|我手上全是紫色的黏糊糊的东西。|🫠
+blob|一团||A blob of jam fell on my shirt.|一团果酱掉到了我的衬衫上。|🍓
+shriek|尖叫||She shrieked when the frog jumped onto her lap.|青蛙跳到她腿上时，她尖叫了起来。|😱

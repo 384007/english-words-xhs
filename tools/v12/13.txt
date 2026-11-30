@@ -1,0 +1,81 @@
+@ v12-cooking|Cooking & Treats|烹饪与美食|🧁
+recipe|食谱|rec-i-pe|Grandma's pancake recipe is a family secret.|奶奶的煎饼食谱是家里的秘密。|📖
+ingredient|原料|in-gre-di-ent|Eggs are the main ingredient in this cake.|鸡蛋是这款蛋糕的主要原料。|🥚
+flour|面粉|flou-r|There was flour all over the kitchen after we baked.|烤完东西后，厨房里到处都是面粉。|🌾
+yolk|蛋黄||I like my egg yolk soft and runny.|我喜欢蛋黄软软的、流心的。|🍳
+dough|面团||Knead the dough until it's smooth.|揉面团直到它变光滑。|🥖
+batter|面糊|bat-ter|Pour the batter into the hot pan.|把面糊倒进热锅里。|🥞
+crust|外皮；面包皮||My sister cuts the crust off her sandwiches.|我妹妹会把三明治的面包边切掉。|🍞
+crumb|碎屑||There are cookie crumbs all over the sofa.|沙发上到处都是饼干屑。|🍪
+loaf|一条（面包）||Can you buy a loaf of bread on the way home?|回家路上能买一条面包吗？|🍞
+muffin|松饼|muf-fin|I had a blueberry muffin for breakfast.|我早餐吃了一个蓝莓松饼。|🧁
+cupcake|纸杯蛋糕|cup-cake|Each cupcake had a cherry on top.|每个纸杯蛋糕上都有一颗樱桃。|🧁
+biscuit|饼干|bis-cuit|Would you like a biscuit with your tea?|你要不要配茶吃块饼干？|🍪
+syrup|糖浆|syr-up|Pour some maple syrup on your waffles.|在华夫饼上浇些枫糖浆。|🍯
+oatmeal|燕麦粥|oat-meal|A bowl of warm oatmeal keeps me full all morning.|一碗热燕麦粥让我一上午都不饿。|🥣
+milkshake|奶昔|milk-shake|We shared a chocolate milkshake with two straws.|我们用两根吸管一起喝一杯巧克力奶昔。|🥤
+cocoa|可可|co-coa|Hot cocoa is the best drink on a snowy day.|下雪天最好的饮料就是热可可。|☕
+pasta|意大利面|pas-ta|We had pasta with tomato sauce for dinner.|我们晚饭吃了番茄酱意大利面。|🍝
+spaghetti|意大利细面|spa-ghet-ti|The puppy ate a long piece of spaghetti.|小狗吃了一根长长的意大利面。|🍝
+stew|炖菜||Mom made a warm beef stew for the cold night.|妈妈为这个寒夜做了一锅暖暖的炖牛肉。|🍲
+curry|咖喱|cur-ry|This chicken curry is a little too spicy for me.|这道咖喱鸡对我来说有点太辣了。|🍛
+sushi|寿司|su-shi|I tried sushi for the first time and loved it.|我第一次吃寿司，太喜欢了。|🍣
+taco|墨西哥卷饼|ta-co|Tuesday is taco night at our house.|周二是我们家的卷饼之夜。|🌮
+sauce|酱汁||Dip your fries in the sauce.|把薯条蘸一下酱汁。|🥫
+ketchup|番茄酱|ketch-up|He puts ketchup on everything, even eggs.|他什么都加番茄酱，连鸡蛋也不例外。|🍅
+mustard|芥末酱|mus-tard|Do you want mustard on your hot dog?|你的热狗要加芥末酱吗？|🌭
+mayonnaise|蛋黄酱|may-on-naise|This potato salad has too much mayonnaise.|这份土豆沙拉蛋黄酱放太多了。|🥗
+vinegar|醋|vin-e-gar|We dip our dumplings in vinegar.|我们吃饺子蘸醋。|🥟
+spice|香料||This soup needs a little more spice.|这汤需要再多放点香料。|🌶️
+herb|香草||We grow herbs like mint and basil in pots.|我们在花盆里种薄荷和罗勒之类的香草。|🌿
+grate|擦碎||Grate some cheese over the pasta.|在意大利面上擦些奶酪碎。|🧀
+knead|揉（面）||We took turns to knead the bread dough.|我们轮流揉面包面团。|🥖
+roast|烤||We roast a chicken every Sunday.|我们每周日都烤一只鸡。|🍗
+simmer|小火慢炖|sim-mer|Let the soup simmer for twenty minutes.|让汤小火炖二十分钟。|🍲
+chewy|有嚼劲的|chew-y|These toffees are so chewy they stick to my teeth.|这些太妃糖很有嚼劲，都粘牙了。|🍬
+bland|淡而无味的||The hospital food was bland, so I added salt.|医院的饭菜没什么味道，所以我加了盐。|🥄
+greasy|油腻的|greas-y|These fries are too greasy for me.|这些薯条对我来说太油了。|🍟
+crispy|酥脆的|crisp-y|I love crispy bacon in the morning.|我喜欢早上吃酥脆的培根。|🥓
+creamy|奶油般的；柔滑的|cream-y|This mushroom soup is rich and creamy.|这碗蘑菇汤浓郁顺滑。|🍄
+buffet|自助餐|buf-fet|The hotel buffet had ten kinds of cake.|酒店自助餐有十种蛋糕。|🍽️
+barbecue|烧烤|bar-be-cue|We're having a barbecue in the garden tonight.|我们今晚在花园里烧烤。|🍖
+takeaway|外卖|take-a-way|Let's order a takeaway; nobody wants to cook.|我们点外卖吧，没人想做饭。|🥡
+delivery|递送；送货|de-liv-er-y|The pizza delivery took only twenty minutes.|披萨二十分钟就送到了。|🛵
+portion|一份|por-tion|The portions at this café are huge.|这家咖啡馆的份量很大。|🍛
+spoonful|一勺|spoon-ful|Add a spoonful of honey to your tea.|在茶里加一勺蜂蜜。|🥄
+mouthful|一口|mouth-ful|Don't talk with a mouthful of food.|嘴里塞满食物时不要说话。|😋
+ham|火腿||I'd like a ham and cheese sandwich, please.|我想要一个火腿奶酪三明治。|🥪
+beef|牛肉||We had beef noodles for lunch.|我们午饭吃了牛肉面。|🥩
+pork|猪肉||Grandma makes dumplings with pork and cabbage.|奶奶包猪肉白菜饺子。|🥟
+wheat|小麦||Bread is made from wheat.|面包是用小麦做的。|🌾
+oat|燕麦||Horses love to eat oats.|马很爱吃燕麦。|🐴
+barley|大麦|bar-ley|There's barley in this vegetable soup.|这碗蔬菜汤里有大麦。|🌾
+grain|谷物；颗粒||A grain of sand got stuck in my shoe.|一粒沙子卡在了我的鞋里。|🌾
+peanut|花生|pea-nut|The elephant took a peanut from my hand.|大象从我手里拿走了一颗花生。|🥜
+almond|杏仁|al-mond|She puts sliced almonds on her yogurt.|她在酸奶上放杏仁片。|🌰
+walnut|核桃|wal-nut|A walnut looks a little like a tiny brain.|核桃看起来有点像一个小小的大脑。|🌰
+cashew|腰果|cash-ew|Cashews are my favorite nuts.|腰果是我最喜欢的坚果。|🥜
+chestnut|栗子|chest-nut|We roasted chestnuts on the fire in winter.|冬天我们在火上烤栗子。|🌰
+pickle|泡菜；腌黄瓜|pick-le|Please take the pickles out of my burger.|请把我汉堡里的酸黄瓜拿掉。|🥒
+paprika|红椒粉|pa-pri-ka|Sprinkle some paprika on the eggs for color.|在鸡蛋上撒点红椒粉增色。|🌶️
+cinnamon|肉桂|cin-na-mon|The kitchen smells of cinnamon and apples.|厨房里飘着肉桂和苹果的香味。|🍎
+vanilla|香草|va-nil-la|I'll have one scoop of vanilla, please.|请给我一勺香草味的。|🍦
+lollipop|棒棒糖|lol-li-pop|The doctor gave me a lollipop after my shot.|打完针后医生给了我一根棒棒糖。|🍭
+toffee|太妃糖|tof-fee|Grandpa always has toffee in his coat pocket.|爷爷的外套口袋里总有太妃糖。|🍬
+caramel|焦糖|car-a-mel|The popcorn was covered in sticky caramel.|爆米花裹满了黏黏的焦糖。|🍮
+marshmallow|棉花糖|marsh-mal-low|My marshmallow caught fire over the campfire!|我的棉花糖在营火上着火了！|🔥
+crisps|薯片（英）||Would you like salt or cheese crisps?|你要原味还是奶酪味的薯片？|🥔
+pretzel|椒盐卷饼|pret-zel|I bought a warm pretzel at the train station.|我在火车站买了一个热乎乎的椒盐卷饼。|🥨
+cracker|饼干；薄脆|crack-er|The parrot wants a cracker.|鹦鹉想要一块饼干。|🦜
+doughnut|甜甜圈|dough-nut|The police officer bought a box of doughnuts.|警察买了一盒甜甜圈。|🍩
+brownie|布朗尼|brown-ie|We sold brownies at the school bake sale.|我们在学校的烘焙义卖上卖布朗尼。|🍫
+custard|奶油冻|cus-tard|We had warm custard with our apple pie.|我们吃苹果派时配了温热的蛋奶冻。|🍮
+sprinkles|彩色糖粒|sprin-kles|Can I have rainbow sprinkles on my ice cream?|我的冰淇淋能加彩虹糖粒吗？|🍨
+gum|口香糖；牙龈||Please don't stick your gum under the desk.|请不要把口香糖粘在桌子底下。|🍬
+bubblegum|泡泡糖|bub-ble-gum|He blew a bubblegum bubble as big as his face.|他吹了一个和脸一样大的泡泡糖泡泡。|🫧
+sorbet|冰沙|sor-bet|Lemon sorbet is perfect on a hot day.|柠檬冰沙在大热天最合适了。|🍧
+sundae|圣代|sun-dae|I ordered a sundae with chocolate sauce.|我点了一份淋巧克力酱的圣代。|🍨
+margarine|人造黄油|mar-ga-rine|Spread a little margarine on your toast.|在吐司上抹一点人造黄油。|🧈
+broth|清汤||Chicken broth is good when you have a cold.|感冒时喝鸡汤很好。|🍜
+gravy|肉汁|gra-vy|Pour some gravy over your mashed potatoes.|在土豆泥上浇些肉汁。|🍛
+omelette|煎蛋卷|om-e-lette|Dad makes a cheese omelette every Saturday.|爸爸每周六都做奶酪煎蛋卷。|🍳

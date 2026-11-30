@@ -5,6 +5,8 @@
 
   var root = (typeof window !== 'undefined') ? window : (typeof global !== 'undefined' ? global : this);
 
+  var APP_VERSION = '1.2.0';
+
   /* ========================================================================
      PURE LOGIC (also exported for the selftest). No DOM access in this block.
      ======================================================================== */
@@ -403,7 +405,7 @@
       return order;
     }
     function groupLabel(g) {
-      var map = { spoken: '高频口语 Spoken', primary: '小学 Primary', middle: '初中 Middle', high: '高中 High', cet: '四六级 CET', ielts: '雅思托福 IELTS/TOEFL' };
+      var map = { spoken: '高频口语 Spoken', primary: '小学 Primary', middle: '初中 Middle', high: '高中 High', cet: '四六级 CET', ielts: '雅思托福 IELTS/TOEFL', cartoon: '动画口语 Cartoon Talk' };
       return map[g] || g;
     }
     function isCleared(w) { return !!state.cleared[w.key]; }
@@ -581,6 +583,9 @@
         }
         scr.appendChild(pay);
       }
+
+      // Version + library size footer (plain text, not interactive).
+      scr.appendChild(el('div', 'sub', 'v' + APP_VERSION + ' · ' + totalWordCount(WORLDS) + ' 个单词 words'));
     }
 
     function buildHomeHeader() {
@@ -637,6 +642,8 @@
         { ic: '🧩', n: '配对消消<small>Matching Pairs</small>', fn: function (s) { modeMatching(s, w); } },
         { ic: '🎬', n: '动画听力<small>Cartoon Listening</small>', fn: function (s) { modeCartoon(s, w); } }
       ];
+      // Only offer Cartoon Listening when this world actually has dialogues (no dead buttons).
+      if (!(DIALOGUES && DIALOGUES[w.key] && DIALOGUES[w.key].length)) { modes.pop(); }
       var grid = el('div', 'menu-grid');
       for (var i = 0; i < modes.length; i++) {
         (function (md) {
@@ -1502,6 +1509,7 @@
     shuffle: shuffle,
     totalWordCount: totalWordCount,
     PaymentProvider: PaymentProvider,
+    VERSION: APP_VERSION,
     REVIEW_STEPS_MIN: REVIEW_STEPS_MIN
   };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; }

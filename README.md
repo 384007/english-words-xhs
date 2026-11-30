@@ -4,22 +4,24 @@ A picture-book-style, fully bilingual (中文 / English) English vocabulary adve
 young learners (and adults). Pure front-end: just open `index.html`. No build step, no server,
 no network requests.
 
-## At a glance
+## At a glance (v1.2.0)
 
-- **Worlds:** 44 total
+- **Worlds:** 79 total
   - **Kids Route:** 24 themed worlds (1833 entries) + 3 adult worlds (182 entries)
-  - **Level Route:** spoken high-frequency (5 files, 530 entries), primary (28), middle/zhongkao (145), high/gaokao (346), CET-4/6 (274), IELTS/TOEFL (269)
-- **Word entries:** 3607 (3293 unique words)
+  - **Level Route:** spoken high-frequency (5 files, 530 entries), **Cartoon Talk (35 files, 3028 entries, new in v1.2.0)**, primary (28), middle/zhongkao (145), high/gaokao (346), CET-4/6 (274), IELTS/TOEFL (269)
+- **Word entries:** 6635 (6321 unique words; v1.1.0 had 3607 / 3293)
 - **Daily spoken phrases:** 394 high-frequency chunks / daily lines
 - **Cartoon dialogues:** 72 original mini-dialogues (3 per kids world) for listening practice
-- **Selftest:** `node tests/selftest.js` → **33 / 33 checks passed**
-- **Total size:** ~1.1 MB (well under the 9 MB cap)
+- **Selftest:** `node tests/selftest.js` → **39 / 39 checks passed**
+- **Dedupe / count report:** `node tools/report_v12.js`
+- **Total size:** ~1.35 MB (well under the 9 MB cap)
 
-Note on the 8,000-10,000 target: this build ships 3293 unique words. A measured top-3,000
-spoken-frequency guarantee would require an offline frequency corpus (e.g. SUBTLEX-US), which is
-not available in the no-network build environment, so spoken coverage was curated from
-high-frequency vocabulary and verified structurally. See `WORDLIST.md` for shipped vs. pending
-stages; more words can be appended as data files without any engine change.
+Note on the 8,000-10,000 target: this build ships 6321 unique words. v1.2.0 added 3028 new
+words in 35 "Cartoon Talk" worlds aimed at cartoon/dialogue coverage (exclamations and sound
+words, talking/thinking verbs, irregular past forms, everyday adverbs, feelings, story and
+adventure vocabulary, home, school, food, town, nature). Every v1.2.0 example sentence was
+written individually for its word; `tools/build_v12.js` rejects template-like sentences. A
+measured top-N frequency guarantee still needs an offline frequency corpus; see `WORDLIST.md`.
 
 ## How to play
 
@@ -53,7 +55,7 @@ Open `index.html` in any modern browser (works on old Android WebViews via `file
 ## Data model
 
 The engine loads **whatever data files exist** and groups worlds by `world.group`
-(`kid`, `adult`, and future `spoken` / `primary` / `middle` / `high` / `cet` / `ielts`),
+(`kid`, `adult`, `spoken`, `cartoon`, `primary`, `middle`, `high`, `cet`, `ielts`),
 rendering a Kids Route plus a Level Route section. Vocabulary can grow file by file without
 touching the engine. See `WORDLIST.md` for the shipped vs. pending data manifest.
 
@@ -83,6 +85,7 @@ least 3 dialogues with transcripts and questions.
 - `data-phrases.js` — 394 spoken phrases.
 - `data-dialogues.js` — 72 cartoon-listening dialogues.
 - `data-spoken-01.js` … `data-spoken-05.js` — spoken high-frequency words (group `spoken`).
+- `data-v12-01.js` … `data-v12-35.js` — v1.2.0 Cartoon Talk worlds (group `cartoon`), generated from `tools/v12/*.txt` by `node tools/build_v12.js`.
 - `data-level-primary-01.js` — primary stage (group `primary`).
 - `data-level-middle-01.js` … `data-level-middle-02.js` — middle school / zhongkao (group `middle`).
 - `data-level-high-01.js` … `data-level-high-03.js` — high school / gaokao (group `high`).
@@ -90,3 +93,13 @@ least 3 dialogues with transcripts and questions.
 - `data-level-ielts-01.js` … `data-level-ielts-03.js` — IELTS/TOEFL core (group `ielts`).
 - `tests/selftest.js` — Node validation script.
 - `WORDLIST.md` — data manifest (shipped + pending stages).
+
+## Changelog
+
+### 1.2.0
+- 35 new Cartoon Talk worlds (group `cartoon`, ids `wv-01`…`wv-35`): +3028 new unique words, library now 6635 entries / 6321 unique.
+- Each new entry has a hand-written example sentence + Chinese translation, syllables and an emoji.
+- Dedupe rules: case-insensitive against the whole library, no regular -s/-ed/-ing forms of shipped words, no base forms of shipped -s/-ing words (a few genuinely different pairs such as `sometime`/`sometimes` are allowlisted in `tools/build_v12.js`).
+- Engine: `VERSION` = `1.2.0` (shown on the home screen footer), `cartoon` route label, and the Cartoon Listening card is hidden for worlds without dialogues (no dead buttons).
+- Selftest grew from 33 to 39 checks (version, new-word dedupe, sentence uses its word, sentence uniqueness, every data file wired into `index.html`).
+

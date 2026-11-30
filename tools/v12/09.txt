@@ -1,0 +1,53 @@
+@ v12-space|Space & Science|太空与科学|🚀
+planet|行星|plan-et|Earth is the planet we live on.|地球是我们居住的行星。|🪐
+mars|火星||Mars is called the red planet.|火星被称为红色星球。|🔴
+jupiter|木星|ju-pi-ter|Jupiter is the biggest planet in our solar system.|木星是太阳系中最大的行星。|🪐
+saturn|土星|sat-urn|Saturn has beautiful rings made of ice.|土星有由冰组成的美丽光环。|🪐
+galaxy|星系|gal-ax-y|Our galaxy has billions of stars.|我们的星系里有数十亿颗恒星。|🌌
+universe|宇宙|u-ni-verse|The universe is bigger than we can imagine.|宇宙比我们能想象的还要大。|🌌
+comet|彗星|com-et|A comet has a long, glowing tail.|彗星有一条发光的长尾巴。|☄️
+meteor|流星|me-te-or|Make a wish when you see a meteor!|看到流星时许个愿吧！|🌠
+asteroid|小行星|as-ter-oid|The spaceship flew around a giant asteroid.|飞船绕过了一颗巨大的小行星。|🪨
+orbit|轨道；绕轨道运行|or-bit|The moon orbits the Earth.|月球绕着地球转。|🛰️
+satellite|卫星|sat-el-lite|A satellite sends TV pictures from space.|卫星从太空传送电视画面。|🛰️
+gravity|重力|grav-i-ty|Gravity makes the apple fall to the ground.|重力使苹果掉到地上。|🍎
+crater|陨石坑|cra-ter|There is a huge crater on the moon.|月球上有一个巨大的陨石坑。|🌕
+ufo|不明飞行物|u-f-o|My cousin says he saw a UFO over the farm.|我表哥说他看见农场上空有一个不明飞行物。|🛸
+launch|发射；推出||We watched the rocket launch on TV.|我们在电视上看火箭发射。|🚀
+countdown|倒计时|count-down|The countdown began: ten, nine, eight...|倒计时开始了：十、九、八……|⏱️
+land|着陆；陆地||The plane will land in ten minutes.|飞机将在十分钟后着陆。|🛬
+oxygen|氧气|ox-y-gen|Astronauts carry oxygen in their tanks.|宇航员把氧气装在罐子里随身携带。|🫧
+spacesuit|宇航服|space-suit|A spacesuit keeps astronauts warm and safe.|宇航服让宇航员保持温暖和安全。|👨‍🚀
+solar|太阳的|so-lar|Our house uses solar panels on the roof.|我们家屋顶上装了太阳能板。|☀️
+system|系统|sys-tem|There are eight planets in our solar system.|我们的太阳系有八颗行星。|🪐
+science|科学|sci-ence|Science is my favorite subject at school.|科学是我在学校最喜欢的科目。|🔬
+tube|管子||Squeeze the paint out of the tube.|把颜料从管子里挤出来。|🧪
+laboratory|实验室|lab-o-ra-to-ry|The scientist works in a big laboratory.|那位科学家在一个大实验室里工作。|🧑‍🔬
+lab|实验室||Wear your goggles in the science lab.|在科学实验室里要戴护目镜。|🥽
+microscope|显微镜|mi-cro-scope|Under the microscope, the drop of water was full of tiny life.|在显微镜下，那滴水里满是微小的生物。|🔬
+magnet|磁铁|mag-net|The magnet picked up all the paper clips.|磁铁把所有回形针都吸了起来。|🧲
+electricity|电|e-lec-tric-i-ty|Lightning is a giant spark of electricity.|闪电是一道巨大的电火花。|⚡
+atom|原子|at-om|Everything is made of tiny atoms.|万物都是由微小的原子构成的。|⚛️
+formula|公式；配方|for-mu-la|The scientist wrote a long formula on the board.|科学家在黑板上写了一个长长的公式。|🧮
+invent|发明|in-vent|I want to invent a robot that cleans my room.|我想发明一个能打扫我房间的机器人。|💡
+inventor|发明家|in-ven-tor|The inventor showed us her flying umbrella.|发明家给我们展示了她会飞的雨伞。|🧑‍🔬
+invention|发明|in-ven-tion|The wheel was one of the greatest inventions.|轮子是最伟大的发明之一。|⚙️
+measure|测量|meas-ure|Measure how tall the plant is every week.|每周量一量这棵植物有多高。|📏
+weigh|称重量||The vet weighed our puppy on a big scale.|兽医用大秤给我们的小狗称了体重。|⚖️
+result|结果|re-sult|The result of the experiment surprised everyone.|实验结果让所有人都很惊讶。|📊
+chemistry|化学|chem-is-try|Mixing baking soda and vinegar is a chemistry trick.|把小苏打和醋混合是一个化学小把戏。|⚗️
+physics|物理|phys-ics|Physics explains why a ball rolls downhill.|物理解释了球为什么会往下坡滚。|🎱
+twilight|黄昏|twi-light|Bats come out at twilight to hunt.|蝙蝠在黄昏时出来觅食。|🦇
+starlight|星光|star-light|We walked home by starlight.|我们借着星光走回家。|✨
+moonlight|月光|moon-light|The lake shone silver in the moonlight.|湖面在月光下泛着银光。|🌕
+daylight|日光|day-light|We need to set up the tent before daylight is gone.|我们得在天黑前把帐篷搭好。|🌤️
+sunlight|阳光|sun-light|Plants need sunlight to grow.|植物生长需要阳光。|☀️
+horizon|地平线|ho-ri-zon|The sun slowly sank below the horizon.|太阳慢慢沉到地平线下。|🌅
+earthquake|地震|earth-quake|The earthquake made the cups shake on the shelf.|地震让架子上的杯子晃了起来。|🌍
+lava|熔岩|la-va|Hot lava poured down the side of the volcano.|炽热的熔岩从火山侧面倾泻而下。|🌋
+ash|灰烬||The volcano covered the town in grey ash.|火山喷出的灰烬覆盖了整个小镇。|🌋
+landslide|山体滑坡|land-slide|Heavy rain caused a landslide that blocked the road.|大雨引发了山体滑坡，堵住了道路。|⛰️
+avalanche|雪崩|av-a-lanche|The skiers hurried away from the avalanche.|滑雪者赶紧躲开雪崩。|🏔️
+tsunami|海啸|tsu-na-mi|A tsunami is a giant wave caused by an earthquake.|海啸是由地震引起的巨浪。|🌊
+wildfire|野火|wild-fire|Firefighters worked all night to stop the wildfire.|消防员彻夜奋战扑灭野火。|🔥
+iceberg|冰山|ice-berg|Only the tip of an iceberg shows above the water.|冰山只有一角露出水面。|🧊

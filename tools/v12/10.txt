@@ -1,0 +1,68 @@
+@ v12-outdoors|Outdoors & Places|户外与地理|🏞️
+trunk|树干；象鼻；后备箱||The elephant lifted the log with its trunk.|大象用鼻子把木头举了起来。|🐘
+twig|细枝||The bird carried a twig back to its nest.|鸟儿衔着一根细枝飞回巢里。|🪺
+bark|树皮；狗叫||Our dog barks at the mailman every day.|我们家的狗每天都冲着邮递员叫。|🐕
+bush|灌木丛||A rabbit hopped out of the bush.|一只兔子从灌木丛里跳了出来。|🌿
+hedge|树篱||The ball went over the hedge into the neighbor's garden.|球越过树篱飞进了邻居的花园。|🌳
+petal|花瓣|pet-al|A daisy has white petals and a yellow middle.|雏菊有白色的花瓣和黄色的花心。|🌼
+blossom|花；开花|blos-som|The cherry trees blossom in spring.|樱桃树在春天开花。|🌸
+moss|苔藓||Soft green moss covered the rocks by the stream.|小溪边的岩石上长满了柔软的绿苔藓。|🌿
+creek|小溪||We caught tadpoles in the creek behind the house.|我们在屋后的小溪里抓蝌蚪。|🏞️
+dirt|泥土；污垢||Wipe the dirt off your knees before you come in.|进来之前把膝盖上的泥擦掉。|🟤
+boulder|巨石|boul-der|A huge boulder blocked the mountain path.|一块巨石挡住了山路。|🪨
+meadow|草地|mead-ow|Cows were eating grass in the sunny meadow.|奶牛在阳光明媚的草地上吃草。|🐄
+barn|谷仓||The horses sleep in the red barn.|马睡在红色的谷仓里。|🛖
+burrow|洞穴；挖洞|bur-row|The rabbit disappeared into its burrow.|兔子钻进洞里不见了。|🐇
+den|兽穴||The fox brought food back to its den.|狐狸把食物带回了它的窝。|🦊
+log|原木||We sat on a log to rest our legs.|我们坐在一根原木上歇歇脚。|🪵
+stump|树桩||A squirrel sat on the stump eating a nut.|一只松鼠坐在树桩上吃坚果。|🌳
+acorn|橡子|a-corn|The squirrel buried an acorn for winter.|松鼠埋了一颗橡子准备过冬。|🌰
+pinecone|松果|pine-cone|We painted pinecones to decorate the table.|我们给松果涂上颜色来装饰桌子。|🌲
+thorn|刺||Roses are pretty, but watch out for the thorns.|玫瑰很漂亮，但要小心它的刺。|🌹
+sunshine|阳光||Let's play outside and enjoy the sunshine.|我们去外面玩，享受阳光吧。|☀️
+snowflake|雪花|snow-flake|Every snowflake has six points.|每片雪花都有六个角。|❄️
+icicle|冰柱|i-ci-cle|Long icicles hung from the roof.|屋顶上挂着长长的冰柱。|🧊
+drizzle|毛毛雨|driz-zle|It's only a drizzle, so we don't need an umbrella.|只是毛毛雨，我们不需要打伞。|🌦️
+region|地区|re-gion|This region is famous for its sweet oranges.|这个地区以甜橙闻名。|🍊
+zone|区域||This is a quiet zone, so please whisper.|这里是安静区，请小声说话。|🤫
+district|区；地区|dis-trict|My school is in the north district of the city.|我的学校在城市的北区。|🏙️
+county|县||The county fair has rides and farm animals.|县集市上有游乐设施和农场动物。|🎡
+state|州；状态||Texas is a very big state in America.|得克萨斯是美国一个很大的州。|🗺️
+province|省|prov-ince|Yunnan is a province in the south of China.|云南是中国南部的一个省。|🗺️
+country|国家；乡村|coun-try|Which country would you most like to visit?|你最想去哪个国家？|🌍
+border|边境；边界|bor-der|We showed our passports at the border.|我们在边境出示了护照。|🛂
+coast|海岸||We drove along the coast and saw seals.|我们沿着海岸开车，看到了海豹。|🌊
+seaside|海边|sea-side|We spent the summer at the seaside.|我们在海边度过了夏天。|🏖️
+bay|海湾||Boats were sailing in the quiet bay.|船只在宁静的海湾里航行。|⛵
+gulf|海湾（大）||Warm water from the gulf brings storms in summer.|夏天海湾里的暖水会带来风暴。|🌀
+strait|海峡||A ferry crosses the strait every hour.|每小时有一班渡轮穿过海峡。|⛴️
+canal|运河|ca-nal|Boats in Venice travel along the canals.|威尼斯的船沿着运河行驶。|🛶
+dam|水坝||Beavers build a dam out of sticks and mud.|河狸用树枝和泥巴筑坝。|🦫
+reservoir|水库|res-er-voir|Our town's water comes from a big reservoir.|我们镇的水来自一个大水库。|💧
+marsh|沼泽地||Frogs croaked all night in the marsh.|青蛙在沼泽地里叫了一整夜。|🐸
+rainforest|雨林|rain-for-est|Many colorful parrots live in the rainforest.|许多五颜六色的鹦鹉生活在雨林里。|🌴
+woodland|林地|wood-land|We saw deer in the woodland near the farm.|我们在农场附近的林地里看到了鹿。|🦌
+prairie|大草原|prai-rie|Buffalo once roamed across the prairie.|野牛曾经在大草原上游荡。|🦬
+plateau|高原|pla-teau|The air is thin on a high plateau.|高原上空气稀薄。|⛰️
+canyon|峡谷|can-yon|Our voices echoed in the deep canyon.|我们的声音在深深的峡谷里回荡。|🏜️
+gorge|峡谷；狼吞虎咽||A rope bridge hung across the gorge.|一座绳桥横跨峡谷。|🌉
+ridge|山脊||We walked along the ridge and saw two valleys.|我们沿着山脊走，看到了两边的山谷。|⛰️
+peak|山峰；顶点||Snow covered the peak all year round.|山峰终年积雪。|🏔️
+summit|山顶；峰会|sum-mit|We took a photo at the summit.|我们在山顶拍了一张照片。|📸
+slope|斜坡||The kids sledded down the snowy slope.|孩子们沿着雪坡滑雪橇下来。|🛷
+dune|沙丘||We rolled down the sand dunes at the beach.|我们在海滩的沙丘上滚下来。|🏜️
+oasis|绿洲|o-a-sis|The camels drank water at the oasis.|骆驼在绿洲喝水。|🌴
+peninsula|半岛|pe-nin-su-la|A peninsula has water on three sides.|半岛三面环水。|🗺️
+riverbank|河岸|riv-er-bank|We had a picnic on the riverbank.|我们在河岸边野餐。|🧺
+brook|小河||A little brook bubbled through the meadow.|一条小溪汩汩地流过草地。|🏞️
+cavern|大洞穴|cav-ern|Bats hung from the roof of the cavern.|蝙蝠倒挂在大洞穴的顶上。|🦇
+quarry|采石场|quar-ry|Big trucks carry stones out of the quarry.|大卡车把石头从采石场运出来。|🚛
+countryside|乡村|coun-try-side|We rode our bikes through the countryside.|我们骑车穿过乡村。|🚲
+wilderness|荒野|wil-der-ness|Bears live deep in the wilderness.|熊生活在荒野深处。|🐻
+outdoors|在户外|out-doors|Let's eat outdoors since it's so sunny.|天气这么晴朗，我们在户外吃吧。|🌳
+indoors|在室内|in-doors|We played board games indoors because it was raining.|因为下雨，我们在室内玩桌游。|🎲
+underground|地下的|un-der-ground|Moles dig tunnels underground.|鼹鼠在地下挖隧道。|🕳️
+underwater|在水下|un-der-wa-ter|Can you hold your breath underwater?|你能在水下憋气吗？|🫧
+uphill|上坡|up-hill|Pushing my bike uphill made my legs tired.|推着自行车上坡让我腿都累了。|⛰️
+downhill|下坡|down-hill|We raced downhill on our scooters.|我们骑着滑板车冲下坡。|🛴
+overhead|在头顶上|o-ver-head|A plane flew low overhead.|一架飞机从头顶低空飞过。|✈️

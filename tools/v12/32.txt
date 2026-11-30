@@ -1,0 +1,69 @@
+@ v12-verbs-f|Storybook Verbs C|故事动词 C|📘
+spatter|溅|spat-ter|Mud spattered the windows of the car.|泥点溅满了车窗。|🚙
+spew|喷出||The dragon spewed fire across the valley.|巨龙在山谷上空喷出火焰。|🐉
+spike|尖刺||The hedgehog's spikes keep it safe.|刺猬身上的尖刺保护着它。|🦔
+splinter|木刺；碎片|splin-ter|I got a splinter from the old fence.|我被旧篱笆扎了一根木刺。|🪵
+spurt|喷出；冲刺||Juice spurted out when I bit the orange.|我咬橙子时果汁喷了出来。|🍊
+sputter|劈啪作响；结巴地说|sput-ter|The candle sputtered and went out.|蜡烛噼啪响了几下就灭了。|🕯️
+squabble|争吵|squab-ble|The seagulls squabbled over a chip.|海鸥为一根薯条争吵不休。|🐦
+squat|蹲||Squat down so you can see the ladybug.|蹲下来，你就能看到瓢虫了。|🐞
+stalk|茎；悄悄跟踪||The cat stalked the bird across the lawn.|猫在草坪上悄悄跟踪那只鸟。|🐈
+stampede|惊跑；蜂拥|stam-pede|The kids made a stampede for the ice cream truck.|孩子们一窝蜂地冲向冰淇淋车。|🍦
+stash|藏匿||He keeps a stash of sweets under his bed.|他在床底下藏了一堆糖果。|🍬
+stifle|忍住；使窒息|sti-fle|She tried to stifle a giggle in class.|她在课上忍着不笑出声。|🤭
+stink|发臭；臭味||These old trainers stink!|这双旧运动鞋好臭！|👟
+stow|收好||Stow your bags under the seat.|把包放在座位下面。|🎒
+straighten|弄直；整理|straight-en|Straighten your tie before the photo.|拍照前把领带弄正。|👔
+strand|一缕；使滞留||A strand of hair fell across her face.|一缕头发落在她的脸上。|💇
+streak|条纹；飞跑||She has a pink streak in her hair.|她的头发里有一缕粉色挑染。|💗
+stride|大步走||Giants can stride across a field in three steps.|巨人三步就能跨过田野。|👣
+strive|努力|strive|We always strive to do our best.|我们总是努力做到最好。|💪
+stub|碰伤（脚趾）；残端||I stubbed my toe on the table leg.|我的脚趾撞到了桌腿。|🦶
+stun|使震惊；使昏迷||The news stunned everyone in the room.|这个消息让房间里所有人都惊呆了。|😲
+swig|大口喝||He took a swig of water from his bottle.|他从水瓶里喝了一大口水。|💧
+swindle|诈骗|swin-dle|The fox tried to swindle the crow out of its cheese.|狐狸想骗走乌鸦的奶酪。|🧀
+swipe|刷；猛击||Swipe left to see the next photo.|向左滑动查看下一张照片。|📱
+swoon|晕倒；着迷||The fans swooned when the singer waved.|歌手一挥手，粉丝们就激动得要晕倒了。|😍
+taunt|嘲弄||The bully taunted him about his glasses.|那个欺负人的家伙拿他的眼镜嘲笑他。|👓
+teeter|摇摇欲坠|tee-ter|The vase teetered on the edge of the shelf.|花瓶在架子边上摇摇欲坠。|🏺
+tend|照料；倾向于||The farmer tends his sheep on the hills.|农夫在山上照看他的羊。|🐑
+thrust|猛推；刺||She thrust the map into my hands.|她把地图一把塞到我手里。|🗺️
+tingle|刺痛；发麻|tin-gle|My fingers tingle after playing in the snow.|在雪地里玩过后我的手指发麻。|🥶
+tinkle|叮当声|tin-kle|The bell on the cat's collar tinkled.|猫项圈上的铃铛叮当作响。|🔔
+toddle|蹒跚学步|tod-dle|The baby toddled towards her daddy.|宝宝摇摇晃晃地朝爸爸走去。|👶
+toil|辛劳||The ants toiled all summer to store food.|蚂蚁整个夏天都在辛勤储存食物。|🐜
+trample|践踏|tram-ple|Please don't trample the flower beds.|请不要踩踏花坛。|🌷
+tread|踩；踏||Tread carefully on the icy path.|在结冰的小路上要小心走。|🧊
+trek|长途跋涉||We trekked for hours through the jungle.|我们在丛林里跋涉了好几个小时。|🌴
+trickle|细流|trick-le|A trickle of water ran down the rock.|一股细流顺着岩石流下。|💧
+trill|颤音||The bird trilled a happy song.|鸟儿婉转地唱着欢快的歌。|🐦
+trim|修剪||Dad trimmed the hedge in the front garden.|爸爸修剪了前院的树篱。|✂️
+twang|拨弦声||He twanged the strings of his guitar.|他拨响了吉他的弦。|🎸
+twiddle|捻弄|twid-dle|He twiddled his thumbs while he waited.|他一边等一边转动着大拇指。|👍
+twitter|（鸟）啁啾|twit-ter|Birds twittered in the trees at dawn.|黎明时鸟儿在树上啁啾。|🐤
+unbutton|解开纽扣|un-but-ton|Unbutton your coat; it's warm inside.|把外套扣子解开吧，屋里很暖和。|🧥
+unearth|发掘|un-earth|The dog unearthed an old bone in the garden.|狗在花园里刨出了一根旧骨头。|🦴
+unleash|释放|un-leash|The wizard unleashed a storm of sparkles.|巫师释放出一阵闪光风暴。|✨
+unravel|解开；揭开|un-rav-el|The kitten unravelled my ball of wool.|小猫把我的毛线团扯开了。|🧶
+unroll|展开|un-roll|Unroll your sleeping bag inside the tent.|在帐篷里铺开你的睡袋。|⛺
+unscrew|拧开|un-screw|Can you unscrew the lid of this jar?|你能把这个罐子的盖子拧开吗？|🫙
+unveil|揭开；推出|un-veil|The mayor unveiled the new statue in the park.|市长为公园里的新雕像揭幕。|🗽
+uproot|连根拔起|up-root|The storm uprooted the old oak tree.|暴风雨把那棵老橡树连根拔起。|🌳
+vault|跳跃；金库||The robbers broke into the bank vault.|强盗闯进了银行金库。|🏦
+veer|突然转向||The bike veered off the path into a bush.|自行车突然拐离小路冲进了灌木丛。|🚲
+vibrate|振动|vi-brate|My phone vibrated in my pocket.|我的手机在口袋里振动了。|📳
+waft|飘荡||The smell of fresh bread wafted from the bakery.|新鲜面包的香味从面包店飘了出来。|🍞
+wallop|猛击|wal-lop|The wave gave the sandcastle a big wallop.|海浪重重地拍在沙堡上。|🌊
+waltz|华尔兹||Grandma and Grandpa waltzed around the kitchen.|爷爷奶奶在厨房里跳起了华尔兹。|💃
+wane|减弱；（月）亏||The moon wanes after it is full.|月亮圆了之后会渐渐亏缺。|🌘
+warble|鸣啭|war-ble|A little bird warbled outside my window.|一只小鸟在我窗外婉转啼鸣。|🐦
+wedge|楔子；塞入||Put a wedge under the door to keep it open.|在门下塞个楔子让门开着。|🚪
+wheeze|喘息||He wheezed after running up the stairs.|他跑上楼梯后直喘粗气。|😮‍💨
+whinny|（马）嘶鸣|whin-ny|The pony whinnied when it saw me.|小马看到我就嘶叫起来。|🐴
+whiz|飞驰；高手||My sister is a whiz at math puzzles.|我姐姐是解数学谜题的高手。|🧮
+whoop|欢呼||The kids whooped with joy when school ended.|放学时孩子们高兴地欢呼起来。|🙌
+wilt|枯萎||The lettuce will wilt if you leave it in the sun.|生菜放在太阳下会蔫掉。|🥬
+wince|皱眉（疼痛）||He winced when the nurse cleaned his cut.|护士清理伤口时，他疼得皱起了眉头。|😣
+wrench|扳手；猛扭||Pass me the wrench so I can fix the bike.|把扳手递给我，我来修自行车。|🔧
+yap|（小狗）狂吠||The little dog yapped at the postman.|小狗冲着邮递员汪汪乱叫。|🐕
+yodel|约德尔唱法|yo-del|The man on the mountain began to yodel.|山上的人开始用约德尔唱法唱歌。|🏔️

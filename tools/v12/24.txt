@@ -1,0 +1,69 @@
+@ v12-adj-a|Describing Words A|形容词 A|🎨
+able|能够的|a-ble|Will you be able to come to my party?|你能来参加我的派对吗？|🎉
+alive|活着的|a-live|The fish is still alive; put it back in the water!|鱼还活着，快把它放回水里！|🐟
+annual|每年的|an-nu-al|The annual sports day is in May.|一年一度的运动会在五月举行。|🏅
+attractive|有吸引力的|at-trac-tive|The bright flowers are attractive to bees.|鲜艳的花朵很吸引蜜蜂。|🐝
+awful|糟糕的|aw-ful|This medicine tastes awful!|这药真难吃！|🤢
+awkward|尴尬的；笨拙的|awk-ward|There was an awkward silence after the joke.|笑话讲完后出现了一阵尴尬的沉默。|😬
+bare|光秃的；赤裸的||The trees are bare in winter.|冬天树上光秃秃的。|🌳
+casual|随意的|cas-u-al|We can wear casual clothes on Friday.|周五我们可以穿便装。|👕
+chief|首领；主要的||The fire chief visited our school.|消防队长来我们学校参观。|🚒
+childish|幼稚的|child-ish|Stop being childish and say sorry.|别那么幼稚，快道歉。|🙄
+civil|公民的；文明的|civ-il|Please keep the discussion civil.|请大家文明地讨论。|🗣️
+crazy|疯狂的|cra-zy|My dog goes crazy when he sees a squirrel.|我的狗一看到松鼠就发疯。|🐿️
+creative|有创造力的|cre-a-tive|She is very creative and makes her own toys.|她很有创造力，自己做玩具。|🎨
+curly|卷曲的|cur-ly|The puppy has curly brown fur.|这只小狗有一身卷曲的棕色毛。|🐩
+elderly|年老的|el-der-ly|We helped an elderly lady cross the road.|我们帮一位老奶奶过马路。|👵
+electric|电的|e-lec-tric|My uncle drives an electric car.|我叔叔开一辆电动车。|🔌
+elegant|优雅的|el-e-gant|The swan looked elegant on the lake.|天鹅在湖上显得很优雅。|🦢
+endless|无尽的|end-less|The summer holidays felt endless.|暑假感觉好像没有尽头。|🌞
+eternal|永恒的|e-ter-nal|The story is about a fairy with eternal youth.|这个故事讲的是一个永葆青春的仙女。|🧚
+expert|专家|ex-pert|My cousin is an expert at building lego.|我表哥是拼乐高的高手。|🧱
+faithful|忠实的|faith-ful|The faithful dog waited at the station every day.|那只忠实的狗每天都在车站等候。|🐕
+familiar|熟悉的|fa-mil-iar|That song sounds familiar.|那首歌听起来很耳熟。|🎶
+filthy|肮脏的|filth-y|The dog came back from the swamp filthy.|狗从沼泽回来时脏兮兮的。|🐕
+final|最后的；决赛|fi-nal|This is your final chance to answer.|这是你最后一次回答的机会。|⌛
+fond|喜爱的||Grandma is very fond of her old cat.|奶奶非常喜欢她的老猫。|🐈
+foreign|外国的|for-eign|She can speak three foreign languages.|她会说三门外语。|🌍
+former|以前的|for-mer|Our new coach is a former Olympic swimmer.|我们的新教练以前是奥运游泳运动员。|🏊
+fortunate|幸运的|for-tu-nate|We were fortunate to find seats on the train.|我们很幸运在火车上找到了座位。|🍀
+frank|坦白的||To be frank, I didn't like the movie.|坦白说，我不喜欢那部电影。|🎬
+frequent|频繁的|fre-quent|There are frequent buses to the city center.|去市中心的公交车班次很多。|🚌
+frozen|冷冻的；结冰的|fro-zen|We skated on the frozen lake.|我们在结冰的湖面上滑冰。|⛸️
+fuzzy|毛茸茸的；模糊的|fuz-zy|The baby chick was soft and fuzzy.|小鸡又软又毛茸茸的。|🐥
+general|一般的；将军|gen-er-al|The general led his army across the river.|将军带领军队渡过了河。|🎖️
+global|全球的|glob-al|Plastic in the sea is a global problem.|海洋塑料是一个全球性的问题。|🌏
+glorious|辉煌的；灿烂的|glo-ri-ous|What a glorious sunny day!|多么灿烂的晴天啊！|☀️
+golden|金色的|gold-en|The field of wheat looked golden at sunset.|日落时麦田一片金黄。|🌾
+grand|宏伟的||The hotel had a grand staircase.|这家酒店有一座宏伟的楼梯。|🏨
+grim|严肃的；阴森的||The sky looked grim before the storm.|暴风雨来临前，天空阴沉沉的。|🌩️
+gross|恶心的；总的||Eww, stepping in gum is so gross!|咦，踩到口香糖真恶心！|🤢
+guilty|内疚的；有罪的|guilt-y|The dog looked guilty next to the torn pillow.|狗站在被扯破的枕头旁，一脸心虚。|🐶
+handsome|英俊的|hand-some|The prince was tall and handsome.|王子又高又英俊。|🤴
+handy|方便的；手巧的|hand-y|A torch is handy when the lights go out.|停电时手电筒很好用。|🔦
+harmful|有害的|harm-ful|Too much sun can be harmful to your skin.|过多的阳光对皮肤有害。|☀️
+hollow|空心的|hol-low|The owl lives in a hollow tree.|猫头鹰住在一棵空心树里。|🦉
+holy|神圣的|ho-ly|The temple is a holy place, so please be quiet.|寺庙是神圣的地方，请保持安静。|🛕
+homemade|自制的|home-made|Grandma's homemade jam is the best.|奶奶自制的果酱是最好吃的。|🍓
+ideal|理想的|i-de-al|This is the ideal spot for a picnic.|这是野餐的理想地点。|🧺
+idle|闲置的；懒散的|i-dle|Don't leave the car engine idle for too long.|别让汽车引擎空转太久。|🚗
+illegal|违法的|il-le-gal|It's illegal to drive without a license.|无证驾驶是违法的。|🚫
+impossible|不可能的|im-pos-si-ble|Nothing is impossible if you keep trying.|只要坚持，没有什么是不可能的。|✨
+innocent|无辜的|in-no-cent|The puppy gave me an innocent look.|小狗一脸无辜地看着我。|🐶
+internal|内部的|in-ter-nal|Your heart and lungs are internal organs.|心脏和肺是内脏器官。|🫀
+junior|年少的；初级的|jun-ior|My brother plays in the junior team.|我弟弟在少年队踢球。|⚽
+keen|热衷的；敏锐的||Dogs have a keen sense of smell.|狗的嗅觉非常灵敏。|🐕
+lame|跛的；蹩脚的||That was a lame excuse for being late.|那是个蹩脚的迟到借口。|🙄
+legal|合法的|le-gal|Is it legal to fish in this lake?|在这个湖里钓鱼合法吗？|🎣
+lively|活泼的|live-ly|The market is lively on Saturday mornings.|周六早上市场很热闹。|🛍️
+local|当地的|lo-cal|We buy vegetables from the local farm.|我们从当地农场买蔬菜。|🥬
+magnificent|壮丽的|mag-nif-i-cent|The view from the mountain was magnificent.|从山上看到的景色壮丽极了。|🏔️
+main|主要的||The main road is closed for the parade.|主干道因游行而封闭。|🛣️
+male|男性的；雄性的||The male peacock has bright tail feathers.|雄孔雀有鲜艳的尾羽。|🦚
+female|女性的；雌性的|fe-male|The female lion does most of the hunting.|母狮承担了大部分的狩猎任务。|🦁
+mild|温和的||Winters here are mild, so it rarely snows.|这里冬天很温和，很少下雪。|🌤️
+minor|较小的；次要的|mi-nor|It's only a minor cut, so don't worry.|只是个小伤口，别担心。|🩹
+modest|谦虚的|mod-est|She is modest about her singing talent.|她对自己的歌唱天赋很谦虚。|🎤
+moist|湿润的||Keep the soil moist so the seeds can grow.|保持土壤湿润，种子才能发芽。|🌱
+muddy|泥泞的|mud-dy|Take off your muddy boots at the door.|在门口把沾满泥的靴子脱掉。|🥾
+mysterious|神秘的|mys-te-ri-ous|A mysterious box appeared on our doorstep.|一个神秘的盒子出现在我们家门口。|📦
